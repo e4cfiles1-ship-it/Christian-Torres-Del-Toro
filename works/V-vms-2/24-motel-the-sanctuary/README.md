@@ -1,0 +1,37 @@
+# MOTEL (THE SANCTUARY)
+`no. 24` · V · VISUAL MYTHOLOGY SYSTEM / II
+
+## From THE WORK (catalogue, Nov 27, 2026) — his words, verbatim
+
+```text
+SILVER GELATIN PHOTOGRAPHY / 2013
+WHAT IT IS
+
+Photographs of the rooms gays are made to go to, by the hour: the motel,
+the bathhouse, the locker, the stall.
+
+THESIS
+
+The intimacy wasn’t secret by nature. People were made to hide it.
+The room is permission, secrecy, and the last door before the sidewalk.
+The maid must know our face.
+
+PROCESS
+
+The voyeur method. I enter after the guests leave and before the maid
+arrives, and I photograph the interval: the sheets, the stains, the dent in
+the pillow.
+I paired the maid’s cart clean and contaminated — working-class labor
+paid to scrub away the evidence of people made to hide their intimacy, so
+the room can be rented again.
+```
+
+## Where the material lives
+
+- *This Place Is My Body* deck slides 2–10, 14, 17–19, 42–52, 63 and curated PDF ch. 01 'Sanctuary' pp. 4–11 and ch. 07 'Voyeur' pp. 41–48. Previews here, voyeur frames in `previews/voyeur/`.
+- Wall text, his poem signed C.Del Toro: 'I had a dream and You were in it… The maid must know our face.' (also in Drive *Chris.pdf*).
+- Drive: *PAPI* §2.3 (sanguine corridors, cyan regulation, room 222, the brass luggage cart under the shark painting).
+
+## Previews in this folder
+
+29 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
