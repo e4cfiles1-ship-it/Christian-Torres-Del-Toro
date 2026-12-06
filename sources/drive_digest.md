@@ -103,3 +103,61 @@ Short AI reply about device privacy. No gold.
 
 ### Bitch you look at each image you found (2026-07-16)
 AI speculation about Surfside rubble markers and a military data system. Unverified. No gold; keep out of anything public.
+
+### The true line is that through the hands… (2026-07-02)
+His correction, then the split: **Maggy Cuesta = the key to the system, the way of seeing; Maria Del Toro = the key to the hands, what is handed down (the camera, the prints, the negative).** Sagrada Família as the unfinished family temple built across generations of hands.
+- GOLD: the two keys, Maggy (seeing) and Maria Del Toro (hands). This explains the name del Toro inside the book. Confirm with him who Maria Del Toro is before printing.
+
+### Untitled (2026-06-27)
+AI reading of a set of contact sheets: fireplace sequence in sick greens over an Oriental rug; interior chamber in blue, magenta and red with LED string lights framing a white door like a proscenium; lit full-length mirrors making doubles; silhouettes; a projected grid of lines on a torso.
+- GOLD: the series exists and is strong on paper. Which body is it (Transient lovers? Cruising Eden?) — ask him.
+
+### No, you're not understanding. It has to be a free… (2026-06-29)
+His model **Free Ticket Tuesdays**: a free screening, the theater earns on concessions, a QR code on screen funds the filmmaker directly, launched during Art Basel. Part of Out of Nothing / Movie Theater Tuesdays.
+- GOLD: the model in one paragraph for the civic section.
+
+### Jet Fuel — "I am a Christian apostle from the AIDS g…" (2026-06-21)
+A litany of indictments (Israel, Florida, Miami-Dade, the SBC) naming many living people.
+- Flag: per his rule, none of the named allegations go into the book. The public ADAP cut (Jan 2026) can be cited from news for *The Reclaimed Testament* if he wants it.
+
+### You are the physical collision point… (2026-07-28)
+AI run over his raw DNA file (631,455 markers, 19,495 indels). Private. No gold.
+
+### Yeah — I know enough… (2026-06-29) · Generate Audio Overview (2026-07-01)
+A sign-off message; an empty audio-overview stub ("South Florida Zoning Mathematically Mandates Homelessness"). No gold.
+
+### Empty documents
+Class 1 Lecture Script; Lucid Dreaming & AI Recreation field guide; Full Course Progression; New World Map Oolite Partnership. Titles only. The real versions are probably in Oolight or his files elsewhere.
+
+### Parallel_Archive_Joseph_Tamargo_Lineage.pdf (2026-07-30; two copies)
+Four-page dossier dedicated to Tamargo and Martínez-Cañas. Contains his best **first-person telling** of the Herald day: "On my way to photograph the Miami Herald building, I saw another photographer setting up a large-format view camera… I ran toward the spot to try to meet him—but by the time I reached the footprint, I missed him… I set up my 4x5 camera in the exact spot where he had stood… Every time I looked at that negative in my archive over the years, I always wondered who that photographer was and what had happened to him." Adds a 15th pair: Vultures (his single raptor on blue sky, Feb 11, 2014; Hernandez's swarm at dusk, Feb 9, 2016).
+- GOLD: that paragraph, verbatim, opens the two-Christian chapter. The dedication line to both teachers.
+
+### Interpersonal Perception and Social Stigma Lesson (2026-07-14, long Gemini export)
+Starts as a greeting lesson for the 99X board ("salut, ça va bien"), turns into his AT&T record: written up on day three, the adherence metric, the 46 phones sold, the fruit basket. One line of his: "They didn't know they were rigged; they thought they were effective."
+- GOLD: none for the art book. Source for a future film or the firsthand account.
+
+### What I got in trouble for: adherence to the call over adherence to their system (2026-07-14)
+AI reply framing his AT&T "trouble" as witness adherence. No gold for the book; the phrase "adherence to the call over adherence to their system" is his and could title the AT&T chapter of a film.
+
+### did I have any shooting stars… (2026-08-11)
+Astrology and the Halley's Comet outburst of Feb 12, 1991. No gold.
+
+### Chris.pdf (2026-03-08) — "Presentation 4"
+Screens of the two Instagram feeds side by side, "The first image his mom sent me", "This is him he passed away / Both images on 4x5 camera / This is me I'm chris 2 cheese". Then two poems:
+1. "Felix": *body open curtains / sheets / it was beside you, then we both got up from bed / leaving creases and our sweat… i must have missed you, too*. Authorship not marked.
+2. Signed **"-C.Del Toro"**: *I had a dream and / You were in it. / The bed was made until we got in it / White sheets like mom's linin… Our cigarettes left behind our portraits with ash. / The maid must know our face*.
+- GOLD: the C.Del Toro poem, verbatim. It is the Palacio/Trace chapter in eleven lines ("The maid must know our face"). The "Felix" poem only after he confirms who wrote it.
+
+### Bro.pdf (2026-04-23) — "Presentation 20"
+51-page image deck titled **BARDO**, with a section **PLUMAS**. Pages are images only (no text layer).
+- GOLD: the BARDO sequence itself; render the pages to see it when building.
+
+### Parallel_Archive_Dr_Joseph_Cambray_Submission.pdf (2026-07-30)
+Same telling as the Tamargo dossier, dated "In 2014", plus three questions for Cambray (emergence; the silver print as a bridge across death; how a funeral director's practice changes the container for a dead peer's work).
+- GOLD: the third question is a strong line for the book: what it means for a funeral director to hold a dead peer's archive.
+- Flag: pair dates disagree across docs (Beach/Plastic: his 2014 vs Oct 2019; Hernandez's 2016 vs Aug 2017). Pull the Instagram post dates before printing captions.
+
+### The Brilliant Blue Book — FINAL DRAFT.pdf (2026-07-20, in "Untitled folder")
+*Liber Caeruleus Novus — A Manual for the 99*, about 20,500 words. Foreword "The Witness and the Wound", then seven chapters: The Broken Contract; The Body Inside the Budget; The Bond (Florida's public money and someone else's war); The Mirror and the Machine; The Social Clitoris; The Engagement Machine; Call On Me. Full text saved as `sources/brilliant_blue_book_final_draft.txt`.
+- GOLD: for the art book, only the origin material, and the *Full Density Master* foreword is the stronger telling. The manual itself is its own book (civic and political), not part of the body-of-work PDF.
