@@ -1,0 +1,63 @@
+# Drive digest — what each document holds
+
+Read in full on 2026-12-06. Each entry: what it is, the structures it locks, and flags for the curator. Flags never rewrite his work; they point to conflicts with his standing rules.
+
+---
+
+## Google Slides
+
+### BODY PROXY — Artist Lecture & Critique (2026-11-05)
+Lecture deck for Oolite. Plastic pharmacy bags (CVS, Navarro) on the body: "Told I was trash for living my authentic truth, I placed their words directly onto my body." Arc: studio plastic → sacred drapery (Christ's burial linen, by accident) → street → ocean surf and rock → AI ("algorithmic essence"). Modern Descent from the Cross: every mourner wears his face, utility poles and fireworks for Golgotha, white cloth as the bridge. Lineage: Rubens Descent (1612–14), Caravaggio Entombment (1603–04), Cabanel. Part II is a live edit of his own 21-page Body Proxy PDF: KEEP pp. 4, 8, 13–15 (CVS bag, driftwood, rocks, surf); CUT pp. 7, 11 (bikini lawn, mural), p. 10 (neon grass), pp. 12, 17–20 (duplicates, ten studio silhouettes). Student rules: album over playlist; define the anchor; sequence is story; emotional distance.
+- Flag: the Part II cut is a teaching demo. For his own selections the standing rule is include a lot, remove from the mass.
+
+### Gnostic Archetypes & Clinical Diagnoses (2026-10-27)
+"Earth Is Hell." Nag Hammadi (1945) paired with diagnoses and paintings: schizophrenia / Yaldabaoth surveillance / Bosch; panic / Munch The Scream; depression / van Eyck; OCD / Botticelli Map of Hell; bipolar / Blake's fall of Lucifer. Closes on Gospel of Thomas 70.
+- Lane: research and teaching, not a photo body.
+
+### Silvio Prococci — Curated Sequence & Shooting Direction (2026-11-15)
+Student deck. Five-image arc: The Gray Room (boy on step-stool) → The Shrine (gold-horned skull in foliage) → Crossed Wires (sneakers on lines) → NW 1st Ave (wheelchair, Tesla, mixer) → Insurance Nation (man sleeping under bench ads). Next: Wall & Eggleston. Also a .pptx version (Silvio_Shooting_Direction_FINAL 3).
+
+### Aliya Weitz Critique Deck (2026-11-16)
+Student review: visual identity, proactive exposure, master archive (clean negative, 1200 dpi TIFF, "earn destruction"), assignment The Fragmented Projection (grandfather's portraits projected onto sheer fabric by the water, photograph the memory falling apart).
+
+---
+
+## Google Docs
+
+### Cruising Eden (2026-11-04) — byline "Christian Torres Eden"
+Nine-section prose text, first person. I. The Okeechobee Lattice: Palacio Inn, 699 E Okeechobee Rd, $24 for three hours, the borrowed Calumet 4x5 from Tamargo's cage at MDC, age 23; the motel grammar Threshold, Occupation, Trace, Artifact, Public Framing; the two housekeepers from Managua and Holguín. II. Bathhouse: the blue URINAL sign, the looping monitor, the ceiling dome. III. Craigslist sessions: blindfold, butcher paper, acrylic handprints as "forensic evidence of physical survival", tied to his handprints on the inspector's ladder at two. IV. Studio: the staged scene (striped shirt and ball-gag, hooded kneeling figure in chains, ficus, shrouded mannequin) as "an anatomical dissection of authority"; "You have become the Chief Inspector." V. The Emergence: a woman wading into the bay at sunset, arms framing her head; the five-line life list (ladder at two, classroom at ten, Tampa whirlpool, motel breezeway, dark room); "Best foot first, just in case." VI. Mnemosyne: Fludd, Kircher, Dee, Plato's wax tablet, blackout. VII. Black hole: Carr & Hawking, memory burden, soft hair, image memory; Event → Horizon → Trace → Image; Phanes against the black hole; the Chris2cheese Prize. VIII. Five plates: Light/Image, Eden, Proxy, Quantum Sculpture, Ptah/Creation, each with Plate, Anatomy, History, Science or Mythology, Eden Connection, Cross-References. IX. LeWitt, Ono, 137, Jung–Pauli Unus Mundus, the unsanitized body.
+- Book movements named here: The Palacio, Queer Time, The Ruins.
+- Flags: byline is "Torres Eden", now he signs "Torres del Toro". "Queer Time" uses the word he rejects for his work: ask him, do not change it silently. This prose structure differs from the memory structure (twelve verbs, archetype wheel, positions 13/14): both are his; they have to be reconciled by him.
+
+### PAPI — Curatorial Proposal for Rina Carvajal (2026-11-02)
+Addressed to Rina as Executive Director at MOAD (she is now at Oolite). Four practices in one field: 100 Cines Cubanos (Lido, Astral, Infanta, 23 y 12, Mantilla, Campoamor); studio and fetish portraiture (spiked balaclava mannequin, lampshade nude by the clockwork window, mirror over the groin on the beach, ram skull overhead, older men at rest, urinal water ritual, THE HAND in raw fat); Sanctuary / Palacio Motel (red corridors, cyan rules signs, "TUS SECRETOS MAS INTIMOS", room 222, red bathtub, mint washroom, man in the brass luggage cart under the shark painting); PAPI film on Kodak Brownie double-8mm (oxcarts, pigs, LA MARGARITA, HOSPITAL MUNICIPAL, clowns, tricycles). Sculpture: Moolah (black stretch-wrapped packages on spring scales). Reclaiming "Percy" (his father) is the core. Four zones, print specs (Cines 48x72 on dibond; motel C-prints 24x36 to 40x60; studio gelatin silver in steel).
+- Flags: addressee title is out of date. "queer" appears throughout (his own doc, ask before reuse). Image references are SOURCE_IMAGE numbers only; the image set is not in Drive's top level.
+
+### Architectural Resurrections (2026-09-26)
+Cuban cinemas as "Erasure by Neglect" (Negrete, Arenal, Campoamor, 23 y 12). The AuDHD framework (autistic axis = 4x5 and archival chemistry; ADHD axis = hyper-linking). Almond Blossom at the Olympia: 360° mapping, two-person team, $2 million claimed. March 29, 2026: the Epson archiving scanner destroyed, the ER ceiling of fake sky, "Coming Out of the Dark" IMAX. Cinema Sanctuary / AMC Community Catalyst model.
+- Flag: the $2M figure and the scanner event are his claims; any public use needs his sign-off and backing paper.
+
+### The Contaminated Sanctuary (2026-07-19) — "master structural and theoretical blueprint"
+Method: Quotation → Inversion → Transposition → Multiplication → Counterpoint → Altered Resolution. Five contaminations: material (ruptured vessels over silver gelatin during exposure), bodily, temporal, archival, institutional. The crossed lineage: Martínez-Cañas and Tamargo; the two Christians (christianh626, deceased; chris2cheese) with the same borrowed 4x5. Tripartite time: Event, Recognition, Archive; "B.C." = Before Contact. Palacio Act I grammar: Threshold → Occupation → Trace → Artifact → Public Framing, as a Book of Hours lattice. Body as role substitution (martyr, employee, guardian, witness). Miami as circuit board (motels, utility grid, Herald demolition: color = verb, B&W = noun). Félix González-Torres: from communion to execution (taxes financing policing), symbolic materials only. Status ledger: Plate I.1 Sovereign Icon and I.2 Hialeah Descent are AI-assisted studies (2024); I.3 Portrait with Cigarette, 4x5 silver gelatin (2014); I.4 Blue Plastic Shroud, installation proposal (2016); I.5 Bathing Scene, Palacio, silver gelatin 13x13 in (2015).
+- Note: the Threshold → Trace → Artifact grammar is his own. The twelve locked Palacio words are a separate, also locked, layer.
+
+### Research Plan Refinements and Execution (2026-11-30)
+Long research report. Tamargo lineage (MDC Wolfson 1986–2020, Fulbright 1999, Valparaíso 2001–14). Wave model of the two Christians' pairs: Demolition (Feb 13, 2014, 8:03 PM and 8:08 PM) through Galleries, each with a sonification note (C3 to C8). Spatial exclusion: FL 943.0435, Miami-Dade 2,500 ft buffer, Julia Tuttle Causeway 2006–10, the 2400 N Federal Hwy reporting site; open public-records requests listed. Liber Novus: Ascent (Matins–Compline), Descent (Nox prima–septima), Seven Sermons to the Dead. Critical Aesthetic Pedagogy and the Community Chest game (Fashionista cue, golden sword, Beyoncé-at-GO). Tetrahedron of cultural trauma: Monroe, Diana, Spears, Houston; the Gretchen layer; Nemesis flipped. 2026 astrology timing. The 99 Protocol.
+- Lane: research. Its own conclusion: the two-Christian rhymes come from shared cameras, mentors and city, not fate.
+
+### Chris2Christian — Complete Parallel Archive Walkthrough, Updated (2026-07-30)
+The two Christians: @chris2cheese and the late @christianh626, named here as Christian Hernandez (1991–2018). Timeline: Feb 13, 2014 Herald demolition, 8:03 PM (his color, excavator mid-bite) and 8:08 PM (yours, B&W skeleton), same Calumet 4x5, same footprint; Nov 23–26, 2022 the Bark lead from his mother Vivian, who sends the 8:03 print. Lineage crossed: he went Tamargo → NWSA, you went Martínez-Cañas → Tamargo; both on a Canon EOS 5DS R. Plates: 01 Herald (verb / noun); 02 two faces, one camera; 03 plastic at the surf line (yellow/turquoise vs black/gray); 04 insect alive / insect ending; 05 crowd of heads (mannequins vs marble busts); 06 memento mori (bone vs disco ball); 07 bodies on the apparatus; 08 maternity (spectacle vs sacrament); 09 the same Warhol Double Elvis; 10 the camera itself; 11 overpasses (single vs five-panel polyptych); 12 roosters vs frozen chicken feet; 13 windmills; 14 bananas (private joke vs Dior wall); 15 two rooms, two Davids. Unpaired, kept for honesty: 16 Obey skull stencil, 17 Havana doorway. Closing note in your voice: found, not staged; built the same way, aimed at the same place.
+- Three other versions of this walkthrough sit in Drive (Master, Complete, Visual) plus Plate_01 and Parallel Archive Comparison Analysis. Treat "Updated" as the current one unless you say otherwise.
+- Flags: his surname appears as Hernandez here and as Torres in The Contaminated Sanctuary. His cause of death differs between two docs. Both need Vivian's word before anything public. The doc also logs a personal medical event of yours; keep this file private.
+
+### Visual Mythology System Analysis (2026-06-23)
+The VMS as a 14-image clock in three layers (empirical, symbolic, theoretical). Primary Arc: 01 Sovereign, 02 Persona, 03 Determination, 04 Fractured, 05 Ritualist, 06 Warrior, 07 Divine. Axial: 08 Transcendent Function. Dual Arc: 09 Thanatos/Anima, 10 Shadow/Persona, 11 Martyr/Transcendent, 12 Mask/Primordial Self, 13 Dissolution, 14 Integration. Materials read as forces (leather and chains, plush couch, plastic wrap, neon ring). Rule of Assignment: one primary archetype per plate, second one labeled as contamination. Tear-Away sidebars. Theory: Whitehead (causal efficacy, the feudal body), Cristina Nuñez's SPEX, Mousset-Becouze on Symbolism, Martínez-Cañas.
+- Flag: this 14-position list is not the same as the Cruising Eden wheel in memory (12 surface archetypes plus 13 Sacred Wound and 14 Memento Mori). Both are yours; which one is current is your call.
+
+### The Brilliant Blue Book — Foreword, Full Density Master (2026-07-28)
+First person. "Best foot first, just in case." Born 2:10 PM, Feb 10, 1991. At two, the ladder and the roof that later failed inspection ("Señora, tu hijo se subió al techo"). At ten, Sept 11 in Ms. Cannon's class, the journal entry, the punishment, the assistant: "don't ever let anyone tell you what your art has to be." Tampa: the gasoline, the burned right hand, Christine at the whirlpool. The Canon instead of the piano; shooting left-handed while the right healed. Roof / classroom / fire / camera. Closes on the 99 ask: share with ninety-nine people, "not to create followers. It is to create witnesses."
+- Status: reads finished. Strongest single text in Drive for the origin story.
+
+### AI Analysis of Personal Archives (2026-06-23)
+Long AI-written report around the double archive and the VMS, then out into Florida bond investments, Surfside, international conflict and several named living people.
+- Flags: carries specific allegations against named living people, and a third party's phone number and email. Per your rule, nothing from this file goes into a show document. Kept as a private research record only. Its visual-pair table duplicates the walkthrough above.
