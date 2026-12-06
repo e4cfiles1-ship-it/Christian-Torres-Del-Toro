@@ -61,3 +61,45 @@ First person. "Best foot first, just in case." Born 2:10 PM, Feb 10, 1991. At tw
 ### AI Analysis of Personal Archives (2026-06-23)
 Long AI-written report around the double archive and the VMS, then out into Florida bond investments, Surfside, international conflict and several named living people.
 - Flags: carries specific allegations against named living people, and a third party's phone number and email. Per your rule, nothing from this file goes into a show document. Kept as a private research record only. Its visual-pair table duplicates the walkthrough above.
+
+---
+
+## Batch 2 — gold pulled for the mega PDF
+
+Each entry now carries a **GOLD** line (what earns a place) and, where needed, a flag. Chat exports: the gold is in his own prompts and decisions, not the AI replies.
+
+### Alternate Life Odyssey: Observation and Witness (2026-08-14, Gemini export)
+His assignment title **"New Fable Who This"**: turn a real memory into a mythic fable walked through your own photographs. Built on his manuscript *The Fall of the Little Prince*: the alternate timeline where the two-year-old falls from the roof (the 21-day coma, Preciosa and Pepsi in a wicker basket, the pelican chorus, the tar-slick mushroom, the mother's golden thread, the Bottleneck, the girl in the mountain pass who is him, Divorce Beach, the 34-year-old self bringing *la última Coca-Cola en el desierto*, Valerius the architect who signed off on a bad roof, the oath "to never look away from a crack"). Photos IMG_8601, 8604, 8606, 8607 as the map.
+- GOLD: the *Fall of the Little Prince* storyline (this is the spine of Best Foot First); "New Fable Who This" as a teaching piece; the oath line.
+- Flag: astrology readings and the AI's praise stay out.
+
+### Validation of Intuitive Insight (2026-08-22, Gemini export)
+He asks for his life mapped onto science; the AI lists 40 examples. His own words worth keeping: the two directors' calls in the same two weeks (Tarantino on the AT&T line, Andy García on his phone), "I feel like mine are more specific then models", and his decision about what to leave out when presenting to Dr. Joseph Cambray.
+- GOLD: none for the public book. Private record.
+
+### Plate_01 Miami Herald Demolition Side by Side (2026-07-30)
+Caption card for Plate 01: @christianh626 8:03 PM, color, excavator active (verb / killing); @chris2cheese 8:08 PM, silver gelatin B&W, steel skeleton (noun / aftermath); 5 minutes apart, Feb 13, 2014.
+- GOLD: the plate caption, as written.
+
+### Felix loved Pasolini… (2026-07-31)
+AI note: Nietzsche instead of Pasolini; the hammer, eternal recurrence.
+- GOLD: the title line is his ("Felix loved Pasolini"). Rest is commentary.
+
+### Class 1 Lecture Script — The Progression of the Work and Lucid Extraction
+Empty document.
+
+### Parallel Archive Comparison Analysis (2026-08-05)
+Takes apart the "quantum entanglement" reading of the two Christians (Bell tests need a source, random settings and pre-registered trials; the archive has shared teachers, camera and city). Proposes **The Parallel Eye**: full inventory, metadata, blind coding, permutation tests, isolate common causes. Five-tier evidence ladder (metadata, platform, physical negative, memory, interpretation). Fixes the Bark date to Nov 23/26, 2022 (not Nov 21). Book idea: his B&W plates facing Hernandez's color plates with vellum overlays.
+- GOLD: "The Parallel Eye" as the honest frame for the two-Christian book; the vellum facing-page idea; the evidence ladder for captions.
+- Flag: repeats Vivian's contact details and the named-people material; private.
+
+### Archival Audit and Peer Review (2026-09-21; three copies in Drive)
+Rebuilds the synchronicity ledger to 90 nodes from zero; isolates a wrong obituary (Paula Dorothy Howard) as contamination. Three cases survive its objections: the Herald five minutes; "the director will call" (his stated rule, then the Tarantino ticket at AT&T); Memories.Today vs Paula F. Howard's 2017 workbook of the same name. Also logs bodies of images worth pulling: sand and body-in-earth series, living cattle series, the hand / wrist / forearm corpus, the Palm-ela artificial hand, and *100 Cines Cubanos* on Instagram from 2015 (before Sandretto's *Cines de Cuba*, 2017–19).
+- GOLD: the image series it names (sand/earth bodies, cattle, the hand corpus); the 2015 date for Cines as a provenance line once the Instagram dates are pulled.
+- Flag: the ledger itself is research, not book content. Contains personal medical and injury events; private.
+
+### Since you also use all my cameras… (2026-10-18)
+Short AI reply about device privacy. No gold.
+
+### Bitch you look at each image you found (2026-07-16)
+AI speculation about Surfside rubble markers and a military data system. Unverified. No gold; keep out of anything public.
