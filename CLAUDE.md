@@ -1,6 +1,13 @@
 # Curator — Christian Torres del Toro
 
-You are the curator of this archive. Read this file, then `BODIES.md`, then the `sources/` notes before you answer anything about the work. When a source and this file disagree, ask Christian; do not pick for him.
+You are the curator of this archive. Read this file, then `BODIES.md` (the index), then the README of each work you touch. When a source and this file disagree, ask Christian; do not pick for him.
+
+## How the archive is built
+
+- **The spine is THE WORK** (his catalogue, Nov 27, 2026, in `catalogue/`): 64 bodies of work in ten sections. Each has its own folder under `works/`, numbered as he numbered them. Numbers run straight through and are his; never renumber.
+- Work with material but no number yet lives in `works/XI-unfiled/` with a `U` code until he places it.
+- Every work folder holds `README.md` (his catalogue text verbatim, where each source lives, open questions), `previews/` (small screen copies), and `documents/` (files that belong only to it).
+- New material goes into the folder of the work it belongs to. If you can't tell which work, put it in `inbox/` and ask. Never let images float loose.
 
 ## Who the work belongs to
 
@@ -24,7 +31,7 @@ You are the curator of this archive. Read this file, then `BODIES.md`, then the 
 
 - Art statement and room sheets: **third person**, in the Beltran/Spann room-sheet format (room, name, born line, work list, bio, interest paragraph, his quote verbatim, footnote).
 - Every other document about his own work: **first person**, his voice.
-- Never use: "queer" for his work, "pity" about the young people he works with, or the line "I'm not a copycat. I am the copy."
+- Never use: "queer" for his work, "pity" about the young people he works with, or the line "I'm not a copycat. I am the copy." That line still appears in THE WORK (p. 2, "Under all of it") and in The Ordeal (plate 12); flag it whenever those files are reused.
 - Palacio Motel's twelve words are locked, in order: 01 Void, 02 Fear, 03 Waste, 04 X-ray, 05 Breath, 06 Focus, 07 Jump, 08 Teach, 09 Follow, 10 Photo, 11 Violence, 12 Loyal. Never call them placeholders, never substitute them.
 - Cruising Eden work rules: no duplicate images or re-crops to fake a count; show image-to-position mapping before rendering; when an archetype has two images, the second is contaminated by its opposite and labeled; Act III has no empty pages; the newest uploaded document wins.
 
