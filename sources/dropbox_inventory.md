@@ -15,3 +15,6 @@ Account: Chris Torres (chris.torres009@icloud.com). Pulled 2026-12-06. Two conne
 Memories.Today folders and films, weddings, quinces, birthdays, named client folders, Premiere and After Effects templates, transitions and lower thirds, long video exports (javier_final.mp4, vrw.mp4, KKK_1.mp4, DJI_0120.mp4).
 
 Not yet opened below the top level.
+
+## Opened
+- `/HIDDEN WORK/MOTEL`: two PDFs, *MOTEL_OLD_EXPLORING IDENTITY.pdf* (38 MB, Apr 2023) and *MOTEL_NEW_EXPLORING IDENTITY.pdf* (218 MB, Apr 2023). Too large for the connector to read (5 MB limit).
