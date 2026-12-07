@@ -102,7 +102,7 @@ const THEME = {
     s.addText(String(p.n).padStart(2, "0"), { placeholder: "num" });
     s.addText(p.cap, { placeholder: "cap" });
     s.addText(p.sec, { placeholder: "sec" });
-    s.addNotes(`Version: Backup Plus/${p.src}\nWhy here: ${p.why}`);
+    s.addNotes(`Version: ${p.src.startsWith("IMG_77") && p.src.includes("sent") ? p.src : "Backup Plus/" + p.src}\nWhy here: ${p.why}`);
   }
 
   // Plate list
@@ -116,7 +116,7 @@ const THEME = {
       { x: M + ci * 6.2, y: 1.9, w: 5.9, h: 5.0, fontSize: 12, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 4, isTextBox: true, objectName: `Plate list ${ci + 1}` });
   });
 
-  const out = path.join(__dirname, "Torres_del_Toro_Palacio_Curator_Packet_v2.pptx");
+  const out = path.join(__dirname, "Torres_del_Toro_Palacio_Curator_Packet_v3.pptx");
   await pres.writeFile({ fileName: out });
   await applyTheme(out, THEME);
   console.log("wrote", out);

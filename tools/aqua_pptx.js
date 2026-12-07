@@ -127,7 +127,7 @@ const THEME = {
   s.addText(D.plates.map((p, i) => ({ text: `${String(p.n).padStart(2, "0")}   ${p.cap}`, options: { breakLine: i < D.plates.length - 1 } })),
     { x: M, y: 1.9, w: 8, h: 5.0, fontSize: 14, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 4, isTextBox: true, objectName: "Plate list" });
 
-  const out = path.join(__dirname, "Torres_del_Toro_AQUA_Curator_Packet.pptx");
+  const out = path.join(__dirname, "Torres_del_Toro_AQUA_Curator_Packet_v2.pptx");
   await pres.writeFile({ fileName: out });
   await applyTheme(out, THEME);
   console.log("wrote", out);
