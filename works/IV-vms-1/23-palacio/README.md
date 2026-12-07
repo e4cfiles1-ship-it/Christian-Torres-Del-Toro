@@ -46,10 +46,11 @@ question to settle first.
 - Drive part 3: motel4.jpg.
 - Upload (Dec 7): *PALACIO MOTEL — Residency, Fellowship & Curator Submission Packet (2026)*. Saved as `documents/DO_NOT_SEND_…` — see Open.
 - Upload (Dec 7): critique of the two diptychs IMG_9308 and IMG_9312 (motel facade beside broken glass on the red ledge; 9312 is the stronger pair). The broken-glass frame is deck slide 71 here.
+- Drive STUDIO CURATOR folder (15AM_Pkpx5wpZ3HS8X_ZcbEWDtPbOlfK6): `01_SECTION_I` motel*.jpg (9 pulled; motel0.jpg 36 MB too big) and `motel_extended_plates` (25 pulled). Three states of the place: the open motel in color (IMG_76xx–77xx), the damaged darkroom prints photographed Feb 11, 2014, and the ruins (IMG_98xx–99xx, incl. the broken glass on the red ledge, IMG_9906/9907). Variant pairs to cut to one or three: IMG_7716/7717, IMG_7718/7719, motel11/motel111, IMG_9876/9877.
 
 ## Previews in this folder
 
-8 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+42 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
 
 ## Documents in this folder
 
