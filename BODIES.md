@@ -42,7 +42,7 @@ Each folder: `README.md` (his catalogue text verbatim, where every source lives,
 
 ## V · VISUAL MYTHOLOGY SYSTEM / II
 
-- [24 MOTEL (THE SANCTUARY)](works/V-vms-2/24-motel-the-sanctuary/README.md) — 29 previews
+- [24 MOTEL (THE SANCTUARY)](works/V-vms-2/24-motel-the-sanctuary/README.md) — 40 previews
 - [25 RESIDUE](works/V-vms-2/25-residue/README.md) — 5 previews
 - [26 THE BLACK LETTERS TO JEAN PIERRE](works/V-vms-2/26-the-black-letters-to-jean-pierre/README.md) — 2 previews
 - [27 CRUISING EDEN](works/V-vms-2/27-cruising-eden/README.md) — 2 previews

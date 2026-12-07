@@ -32,10 +32,11 @@ the room can be rented again.
 - Wall text, his poem signed C.Del Toro: 'I had a dream and You were in it… The maid must know our face.' (also in Drive *Chris.pdf*).
 - Drive: *PAPI* §2.3 (sanguine corridors, cyan regulation, room 222, the brass luggage cart under the shark painting).
 - Dec 7, 2026, Christian on these frames: "these are more about the hookers and the dpacez" [spaces]. The B&W prints here (deck slides 2–10) are Palacio frames, per his call the same day ("the others go in palacio"); the full-res versions are in 23. Slide 63 (room 222, the clock) is AQUA's El Público, Sin título.
+- Masters of the color room portraits, found Dec 7 on the Mac (Downloads): slide 17-1 = `img_0292-enhanced-nr.JPG`; slide 18-1 = `IMG_4183.jpeg`; slide 42-1 = `drive-download-20260825T063726Z-1-001/IMG_3182.jpeg`; slide 43-1 = `111/IMG_0123-topaz-sharpen-denoise.jpeg`; slide 44-1 = `111/_54A8311-topaz-sharpen-denoise.jpeg`; slide 45-1 = `IMG_6792.JPG`; slide 46-1 = `IMG_9661 2.JPG`; slide 48-1 = `Canon EOS 5DS R 8896x5920_004457.JPG`; slide 49-1 = `_MG_9798.JPG`; slide 51-1 = `JEAN0186 2.JPG`; slide 52-1 = `drive-download-20260825T063726Z-1-001/IMG_8732.jpeg`. Previews `previews/master-*`.
 
 ## Previews in this folder
 
-29 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+40 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
 
 ## Open
 

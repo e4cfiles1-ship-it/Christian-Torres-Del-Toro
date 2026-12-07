@@ -89,7 +89,7 @@ const THEME = {
     n += 1; list.push(`${String(n).padStart(2, "0")}   ${cap}`);
     const sl = pres.addSlide({ masterName: "PLATE", sectionTitle: sec });
     const bw = W - 2 * M, bh = H - 0.5 - 0.95;
-    let k = Math.min(bw / p.iw, bh / p.ih); if (maxPpi) k = Math.min(k, 1 / maxPpi);
+    let k = Math.min(bw / p.iw, bh / p.ih); if (maxPpi) k = Math.min(k, maxPpi);
     const w = p.iw * k, h = p.ih * k;
     sl.addImage({ path: p.path, x: M + (bw - w) / 2, y: 0.5 + (bh - h) / 2, w, h, objectName: `Plate ${String(n).padStart(2, "0")}`, altText: cap });
     sl.addText(String(n).padStart(2, "0"), { placeholder: "num" });
@@ -114,7 +114,7 @@ const THEME = {
 
   // II · The rooms
   divider("II · The rooms", "II · The rooms", "The rooms by the hour");
-  for (const p of D.rooms) plate(p, "II · The rooms", "MOTEL (THE SANCTUARY)  ·  n.d.", `${p.note}`, 1 / 130);
+  for (const p of D.rooms) plate(p, "II · The rooms", p.cap, `${p.note}`, p.master ? null : 1 / 90);
 
   // III · The bathhouse, the locker: AQUA
   s = divider("III · The bathhouse, the locker", "III · The bathhouse, the locker", "AQUA, Miami, 2026. " + D.EP_title + ", in the artist’s words");
@@ -126,7 +126,7 @@ const THEME = {
 
   // IV · The stall
   pres.addSection({ title: "IV · The stall" });
-  plate(D.stall, "IV · The stall", "MOTEL (THE SANCTUARY)  ·  n.d.", D.stall.note, 1 / 130);
+  plate(D.stall, "IV · The stall", D.stall.cap, D.stall.note, D.stall.master ? null : 1 / 90);
 
   // Close: the theater under the sand
   pres.addSection({ title: "Close" });

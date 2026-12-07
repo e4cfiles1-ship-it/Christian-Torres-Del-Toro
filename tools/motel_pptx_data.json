@@ -395,112 +395,139 @@
    "iw": 1536,
    "ih": 864,
    "note": "Best copy found so far: This Place Is My Body.pptx, image-12-1.jpeg, 1536x864 px. ",
-   "src": "deck-slide14-1"
+   "src": "deck-slide14-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  n.d."
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide17-1.jpg",
-   "iw": 1536,
-   "ih": 1024,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-02-bellhop.jpeg, 1536x1024 px. ",
-   "src": "deck-slide17-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide17-1.jpg",
+   "iw": 2400,
+   "ih": 1600,
+   "note": "Master: Mac Downloads/img_0292-enhanced-nr.JPG (5184x3456, camera date 2023-11-13).",
+   "src": "deck-slide17-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2023",
+   "master": "img_0292-enhanced-nr.JPG"
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide18-1.jpg",
-   "iw": 673,
-   "ih": 1002,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-03-strawhat.jpeg, 673x1002 px. Needs the master.",
-   "src": "deck-slide18-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide18-1.jpg",
+   "iw": 1749,
+   "ih": 2399,
+   "note": "Master: Mac Downloads/IMG_4183.jpeg (1749x2399, camera date 2025-04-29).",
+   "src": "deck-slide18-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2025",
+   "master": "IMG_4183.jpeg"
   },
   {
    "path": "/home/claude/build/motel_pptx/img/deck-slide19-1.jpg",
    "iw": 1248,
    "ih": 888,
    "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, image-7-1.jpeg, 1248x888 px. ",
-   "src": "deck-slide19-1"
+   "src": "deck-slide19-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  n.d."
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide42-1.jpg",
-   "iw": 856,
-   "ih": 488,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, image-29-1.jpeg, 856x488 px. Needs the master.",
-   "src": "deck-slide42-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide42-1.jpg",
+   "iw": 1536,
+   "ih": 878,
+   "note": "Master: Mac Downloads/drive-download-20260825T063726Z-1-001/IMG_3182.jpeg (1536x878).",
+   "src": "deck-slide42-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  n.d.",
+   "master": "drive-download-20260825T063726Z-1-001/IMG_3182.jpeg"
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide43-1.jpg",
-   "iw": 1480,
-   "ih": 986,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-15-woodroom.jpeg, 1480x986 px. ",
-   "src": "deck-slide43-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide43-1.jpg",
+   "iw": 2400,
+   "ih": 1600,
+   "note": "Master: Mac Downloads/111/IMG_0123-topaz-sharpen-denoise.jpeg (5184x3456, camera date 2024-04-08).",
+   "src": "deck-slide43-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2024",
+   "master": "111/IMG_0123-topaz-sharpen-denoise.jpeg"
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide44-1.jpg",
-   "iw": 1290,
-   "ih": 1922,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-16-poleroom.jpeg, 1290x1922 px. ",
-   "src": "deck-slide44-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide44-1.jpg",
+   "iw": 1600,
+   "ih": 2400,
+   "note": "Master: Mac Downloads/111/_54A8311-topaz-sharpen-denoise.jpeg (5792x8688, camera date 2015-06-16).",
+   "src": "deck-slide44-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2015",
+   "master": "111/_54A8311-topaz-sharpen-denoise.jpeg"
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide45-1.jpg",
-   "iw": 608,
-   "ih": 404,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-17-swirlbed.jpeg, 608x404 px. Needs the master.",
-   "src": "deck-slide45-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide45-1.jpg",
+   "iw": 2048,
+   "ih": 1365,
+   "note": "Master: Mac Downloads/IMG_6792.JPG (2048x1365, camera date 2025-03-12).",
+   "src": "deck-slide45-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2025",
+   "master": "IMG_6792.JPG"
   },
   {
    "path": "/home/claude/build/motel_pptx/img/deck-slide45-2.jpg",
    "iw": 426,
    "ih": 197,
    "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-18-swirl_mirror.jpeg, 426x197 px. Needs the master.",
-   "src": "deck-slide45-2"
+   "src": "deck-slide45-2",
+   "cap": "MOTEL (THE SANCTUARY)  ·  n.d."
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide46-1.jpg",
-   "iw": 357,
-   "ih": 232,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-19-goldcurtains.jpeg, 357x232 px. Needs the master.",
-   "src": "deck-slide46-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide46-1.jpg",
+   "iw": 2048,
+   "ih": 1365,
+   "note": "Master: Mac Downloads/IMG_9661 2.JPG (2048x1365, camera date 2024-08-07).",
+   "src": "deck-slide46-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2024",
+   "master": "IMG_9661 2.JPG"
   },
   {
    "path": "/home/claude/build/motel_pptx/img/deck-slide47-1.jpg",
    "iw": 358,
    "ih": 236,
    "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-20-neon.jpeg, 358x236 px. Needs the master.",
-   "src": "deck-slide47-1"
+   "src": "deck-slide47-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  n.d."
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide48-1.jpg",
-   "iw": 1088,
-   "ih": 728,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, image-30-1.jpeg, 1088x728 px. Needs the master.",
-   "src": "deck-slide48-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide48-1.jpg",
+   "iw": 2400,
+   "ih": 1600,
+   "note": "Master: Mac Downloads/Canon EOS 5DS R 8896x5920_004457.JPG (8688x5792, camera date 2020-06-19).",
+   "src": "deck-slide48-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2020",
+   "master": "Canon EOS 5DS R 8896x5920_004457.JPG"
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide49-1.jpg",
-   "iw": 800,
-   "ih": 528,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, image-31-1.jpeg, 800x528 px. Needs the master.",
-   "src": "deck-slide49-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide49-1.jpg",
+   "iw": 2048,
+   "ih": 1365,
+   "note": "Master: Mac Downloads/_MG_9798.JPG (2048x1365, camera date 2014-03-16).",
+   "src": "deck-slide49-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2014",
+   "master": "_MG_9798.JPG"
   },
   {
    "path": "/home/claude/build/motel_pptx/img/deck-slide50-1.jpg",
    "iw": 159,
    "ih": 229,
    "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-21-yellowtub.jpeg, 159x229 px. Needs the master.",
-   "src": "deck-slide50-1"
+   "src": "deck-slide50-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  n.d."
   },
   {
-   "path": "/home/claude/build/motel_pptx/img/deck-slide51-1.jpg",
-   "iw": 488,
-   "ih": 724,
-   "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, image-32-1.jpeg, 488x724 px. Needs the master.",
-   "src": "deck-slide51-1"
+   "path": "/home/claude/build/motel_pptx/img/master_deck-slide51-1.jpg",
+   "iw": 1601,
+   "ih": 2400,
+   "note": "Master: Mac Downloads/JEAN0186 2.JPG (5464x8192, camera date 2021-10-20).",
+   "src": "deck-slide51-1",
+   "cap": "MOTEL (THE SANCTUARY)  ·  2021",
+   "master": "JEAN0186 2.JPG"
   }
  ],
  "stall": {
-  "path": "/home/claude/build/motel_pptx/img/deck-slide52-1.jpg",
-  "iw": 357,
-  "ih": 231,
-  "note": "Best copy found so far: This_Place_Is_My_Body_v2.pptx, new-23-urinals_kneel.jpeg, 357x231 px. Needs the master.",
-  "src": "deck-slide52-1"
+  "path": "/home/claude/build/motel_pptx/img/master_deck-slide52-1.jpg",
+  "iw": 1536,
+  "ih": 1024,
+  "note": "Master: Mac Downloads/drive-download-20260825T063726Z-1-001/IMG_8732.jpeg (1536x1024).",
+  "src": "deck-slide52-1",
+  "cap": "MOTEL (THE SANCTUARY)  ·  n.d.",
+  "master": "drive-download-20260825T063726Z-1-001/IMG_8732.jpeg"
  }
 }
