@@ -10,3 +10,4 @@ Sequence and reasons: `sequences/23-palacio/2026-12-07-curator-packet.md`. Rebui
 
 Left out on purpose, his call to add: the de la Cruz Collection, Van Gogh (Olympia), Days to Harm (sources not yet checked), and the private system (cycle, synchronicities, dreams).
 - `Torres_del_Toro_Palacio_Curator_Packet_v2.pptx`: v2 as an editable PowerPoint (white design, 26 slides). Speaker notes on each plate give the Backup Plus file and why it sits there. Built with `tools/packet_pptx.js`.
+- `Torres_del_Toro_AQUA_Curator_Packet.pptx` (+ `.pdf`): AQUA in the same system, 16 slides, your finals in your order. Built with `tools/aqua_pptx.js`.
