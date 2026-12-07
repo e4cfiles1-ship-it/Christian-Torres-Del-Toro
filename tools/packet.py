@@ -1,5 +1,6 @@
 import glob, os, sys
 from PIL import Image
+Image.MAX_IMAGE_PIXELS=None
 from reportlab.lib.pagesizes import landscape, letter
 from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics
@@ -17,14 +18,18 @@ T='/tmp/claude-tool-results/ea10abfb-d25e-5658-adb3-8517b1da7823'
 PV='/home/claude/christian-torres-del-toro/works/IV-vms-1/23-palacio/previews'
 def blob(k): return glob.glob(f'{T}/*-{k}-*.jpg')[0]
 O='Palacio Inn, Hialeah'
+BP='/mnt/user-data/uploads/Backup Plus/'
+D14='February 9, 2014'; D24='February 10, 2024'; PR=O+', print'; BY='by February 2014'
 PLATES=[
- ('I','zovafo',O,'February 9, 2014'),('I','i2cimu',O,'February 9, 2014'),('I','5huwso',O,'February 9, 2014'),
- ('I','xms02h',O,'February 9, 2014'),('I','5qloig',O,'February 9, 2014'),('I','g3ckbn',O,'February 9, 2014'),
- ('II','xtfuza',O+', print','by February 2014'),('II','9rms8w',O+', print','by February 2014'),('II','0lmbcy',O+', print','by February 2014'),
- ('II','600h1g',O+', print','by February 2014'),('II','bmmj89',O+', contact strip','by February 2014'),
- ('II','0cn4i9','Damaged print','photographed February 11, 2014'),('II','vgnfjr','Damaged print','photographed February 11, 2014'),
- ('III','nd0hj4',O,'February 10, 2024'),('III','in1hix',O,'February 10, 2024'),('III',PV+'/deck-slide69-1.jpg',O,'n.d.'),
- ('III','bx5xl7',O,'February 10, 2024'),('III','jjhzsd',O,'February 10, 2024'),('III','krotx7',O,'February 10, 2024'),('III','ck1ozf',O,'February 10, 2024')]
+ ('I',BP+'motel/motel0.jpg',O,D14),('I',BP+'motel/IMG_7692-3.jpg',O,D14),('I',BP+'booook/IMG_7699-3.jpg',O,D14),
+ ('I',BP+'motel/IMG_7717-3.jpg',O,D14),('I',BP+'motel/IMG_7719-2.jpg',O,D14),('I',BP+'booook/IMG_7755.jpg',O,D14),
+ ('II',BP+'motel/motel111.jpg',PR,BY),('II',BP+'motel/motel44.jpg',PR,BY),('II',BP+'motel/motel55.jpg',PR,BY),
+ ('II',BP+'motel/motel33.jpg',PR,BY),('II',BP+'motel/motel22.jpg',PR,BY),('II',BP+'motel/xxx25.jpg',PR,BY),
+ ('II',BP+'motel/motel4.jpg',O+', contact strip',BY),
+ ('II',BP+'motel/20140211_134848.jpg','Damaged print','photographed February 11, 2014'),
+ ('II',BP+'motel/20140211_134911-Pano.jpg','Damaged prints','photographed February 11, 2014'),
+ ('III',BP+'booook/IMG_9866.jpg',O,D24),('III',BP+'booook/IMG_9854-Enhanced-NR.jpg',O,D24),('III',BP+'booook/IMG_9898.jpg',O,D24),
+ ('III',BP+'IMG_9877-Enhanced-NR.jpg',O,D24),('III',BP+'IMG_9900-Enhanced-NR.jpg',O,D24),('III',BP+'IMG_9906-Enhanced-NR.jpg',O,D24)]
 SEC={'I':'I · The motel, open','II':'II · The prints','III':'III · The ruin'}
 
 cache='/home/claude/build/packet/img'; os.makedirs(cache,exist_ok=True)
@@ -32,7 +37,7 @@ def img(k):
     src=k if k.startswith('/') else blob(k)
     out=f'{cache}/{os.path.basename(src)}'
     if not os.path.exists(out):
-        im=Image.open(src).convert('RGB'); im.thumbnail((1700,1700)); im.save(out,quality=84)
+        im=Image.open(src); im.draft('RGB',(2400,2400)); im=im.convert('RGB'); im.thumbnail((2200,2200)); im.save(out,quality=85)
     im=Image.open(out); return out, im.size
 
 BIO=("Christian Torres del Toro received a first camera at ten and was working as a photographer by fourteen. "
@@ -86,11 +91,11 @@ def build(v,path):
     # cover
     page()
     if A:
-        place('ck1ozf',W/2-10,72,W/2-62,H-144)
+        place(BP+'IMG_9906-Enhanced-NR.jpg',W/2-10,72,W/2-62,H-144)
         txt(60,H-110,NAME.upper(),'CrSB',13); txt(60,H-200,'Palacio','CrI',58); txt(60,H-232,'2012–2024','Cr',20,MUT)
         txt(60,H-262,'Hialeah, Florida','Cr',14,MUT); txt(60,72,'Selected plates and record','Cr',11,MUT)
     else:
-        p,(iw,ih)=img('ck1ozf'); s=max(W/iw,H/ih); c.drawImage(ImageReader(p),(W-iw*s)/2,(H-ih*s)/2,iw*s,ih*s)
+        p,(iw,ih)=img(BP+'IMG_9906-Enhanced-NR.jpg'); s=max(W/iw,H/ih); c.drawImage(ImageReader(p),(W-iw*s)/2,(H-ih*s)/2,iw*s,ih*s)
         c.setFillColorRGB(0,0,0); c.setFillAlpha(0.55); c.rect(0,0,W*0.46,H,stroke=0,fill=1); c.setFillAlpha(1)
         txt(48,H-80,NAME.upper(),'DjB',11); txt(48,H-170,'PALACIO','DjB',54); txt(48,H-202,'2012–2024  ·  Hialeah, Florida','DjL',14,(0.8,0.8,0.8))
         txt(48,56,'Selected plates and record','DjL',10,(0.8,0.8,0.8))
@@ -138,7 +143,7 @@ def build(v,path):
         xx=60+col*(W/2-30)
         txt(xx,y,f'{i:02d}',SERB,10 if A else 8.5); txt(xx+26,y,f'{where}  ·  {when}',SER,10 if A else 8.5)
         y-=19
-        if i==10: col=1; y=H-100
+        if i==11: col=1; y=H-100
     txt(60,90,NAME,SERB,11 if A else 9.5); txt(60,72,CONTACT,SER,10 if A else 9,MUT)
     c.showPage(); c.save()
 

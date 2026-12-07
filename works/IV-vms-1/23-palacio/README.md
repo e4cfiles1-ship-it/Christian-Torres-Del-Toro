@@ -47,10 +47,11 @@ question to settle first.
 - Upload (Dec 7): *PALACIO MOTEL — Residency, Fellowship & Curator Submission Packet (2026)*. Saved as `documents/DO_NOT_SEND_…` — see Open.
 - Upload (Dec 7): critique of the two diptychs IMG_9308 and IMG_9312 (motel facade beside broken glass on the red ledge; 9312 is the stronger pair). The broken-glass frame is deck slide 71 here.
 - Drive STUDIO CURATOR folder (15AM_Pkpx5wpZ3HS8X_ZcbEWDtPbOlfK6): `01_SECTION_I` motel*.jpg (9 pulled; motel0.jpg 36 MB too big) and `motel_extended_plates` (25 pulled). Three states of the place: the open motel in color (IMG_76xx–77xx), the damaged darkroom prints photographed Feb 11, 2014, and the ruins (IMG_98xx–99xx, incl. the broken glass on the red ledge, IMG_9906/9907). Variant pairs to cut to one or three: IMG_7716/7717, IMG_7718/7719, motel11/motel111, IMG_9876/9877.
+- **Masters on the Backup Plus drive (his MacBook), found Dec 7, 2026.** `/Volumes/Backup Plus/motel/` (303 files: full-res Lightroom edits of the Feb 9, 2014 color set in -2/-3 versions, the B&W print scans motel*.jpg, contact strips motel/motel2/motel3/motel4, bed1 pano, xxx25, the Feb 11, 2014 damaged-print photos incl. a diptych pano; edited May 22, 2026). `/Volumes/Backup Plus/booook/` (1170 files: the book working folder, edited Apr 27, 2026). Drive root: the Feb 10, 2024 ruin set IMG_9854–9919 in Enhanced-NR/SR versions (many frames not yet seen). Also `PALACIO1-001_2.mp4` (324 MB, Mar 2023). Previews of the versions used in packet v2 are `previews/backupplus-*`.
 
 ## Previews in this folder
 
-42 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+68 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
 
 ## Documents in this folder
 
