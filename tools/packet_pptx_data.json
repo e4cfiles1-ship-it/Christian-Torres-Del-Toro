@@ -41,7 +41,17 @@
    "why": "Two beds made, towel swans: the room reset for the next hour."
   },
   {
-   "n": 5,
+   "path": "/home/claude/build/packet/img/bed1.jpg",
+   "iw": 2200,
+   "ih": 774,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "motel/bed1.jpg (9112 px pano, B&W)",
+   "why": "One bed, the lamps on, the door open to the next room.",
+   "sec": "I · The motel, open",
+   "n": 5
+  },
+  {
+   "n": 6,
    "sec": "I · The motel, open",
    "path": "/home/claude/build/packet/img/IMG_7719-2.jpg",
    "iw": 2200,
@@ -51,7 +61,27 @@
    "why": "Two chairs at the blinds."
   },
   {
-   "n": 6,
+   "path": "/home/claude/build/packet/img/IMG_7728_sent.jpg",
+   "iw": 1365,
+   "ih": 2048,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "IMG_7728 (the version you sent Dec 7)",
+   "why": "The teal wall: the dark TV, the mirror, the fridge with the ice bucket.",
+   "sec": "I · The motel, open",
+   "n": 7
+  },
+  {
+   "path": "/home/claude/build/packet/img/IMG_7721_sent.jpg",
+   "iw": 2048,
+   "ih": 1365,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "IMG_7721 (the version you sent Dec 7)",
+   "why": "Looking down: the wastebasket, the nightstand glass, the edge of the bedspread.",
+   "sec": "I · The motel, open",
+   "n": 8
+  },
+  {
+   "n": 9,
    "sec": "I · The motel, open",
    "path": "/home/claude/build/packet/img/IMG_7755.jpg",
    "iw": 2200,
@@ -61,7 +91,7 @@
    "why": "Cups wrapped in plastic, the yellow wall."
   },
   {
-   "n": 7,
+   "n": 10,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/motel111.jpg",
    "iw": 2197,
@@ -71,7 +101,7 @@
    "why": "Suitcases on the walkway: someone arriving or leaving."
   },
   {
-   "n": 8,
+   "n": 11,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/motel44.jpg",
    "iw": 1736,
@@ -81,7 +111,7 @@
    "why": "A door, number reversed."
   },
   {
-   "n": 9,
+   "n": 12,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/motel55.jpg",
    "iw": 2189,
@@ -91,7 +121,7 @@
    "why": "The door at the end of the balcony."
   },
   {
-   "n": 10,
+   "n": 13,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/motel33.jpg",
    "iw": 1736,
@@ -101,7 +131,7 @@
    "why": "The housekeeping cart: who clears the room."
   },
   {
-   "n": 11,
+   "n": 14,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/motel22.jpg",
    "iw": 2103,
@@ -111,7 +141,7 @@
    "why": "The courtyard from the stair."
   },
   {
-   "n": 12,
+   "n": 15,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/xxx25.jpg",
    "iw": 1052,
@@ -121,7 +151,7 @@
    "why": "The bed after."
   },
   {
-   "n": 13,
+   "n": 16,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/motel4.jpg",
    "iw": 1311,
@@ -131,7 +161,7 @@
    "why": "Contact strip: process, not only finished frames."
   },
   {
-   "n": 14,
+   "n": 17,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/20140211_134848.jpg",
    "iw": 2200,
@@ -141,7 +171,7 @@
    "why": "The sign print, damaged."
   },
   {
-   "n": 15,
+   "n": 18,
    "sec": "II · The prints",
    "path": "/home/claude/build/packet/img/20140211_134911-Pano.jpg",
    "iw": 2200,
@@ -151,7 +181,7 @@
    "why": "The stair and the bed prints, damaged, side by side."
   },
   {
-   "n": 16,
+   "n": 19,
    "sec": "III · The ruin",
    "path": "/home/claude/build/packet/img/IMG_9866.jpg",
    "iw": 2200,
@@ -161,7 +191,7 @@
    "why": "Back on the birthday: the same brick pillars, a window punched through."
   },
   {
-   "n": 17,
+   "n": 20,
    "sec": "III · The ruin",
    "path": "/home/claude/build/packet/img/IMG_9854-Enhanced-NR.jpg",
    "iw": 2200,
@@ -171,7 +201,7 @@
    "why": "A headboard left on a green wall, glass on the floor."
   },
   {
-   "n": 18,
+   "n": 21,
    "sec": "III · The ruin",
    "path": "/home/claude/build/packet/img/IMG_9898.jpg",
    "iw": 2200,
@@ -181,7 +211,7 @@
    "why": "The table overturned, the bedspreads on the floor."
   },
   {
-   "n": 19,
+   "n": 22,
    "sec": "III · The ruin",
    "path": "/home/claude/build/packet/img/IMG_9877-Enhanced-NR.jpg",
    "iw": 2200,
@@ -191,7 +221,7 @@
    "why": "The bathroom wall opened to the pipes."
   },
   {
-   "n": 20,
+   "n": 23,
    "sec": "III · The ruin",
    "path": "/home/claude/build/packet/img/IMG_9900-Enhanced-NR.jpg",
    "iw": 2200,
@@ -201,7 +231,7 @@
    "why": "The pink bathroom, gutted."
   },
   {
-   "n": 21,
+   "n": 24,
    "sec": "III · The ruin",
    "path": "/home/claude/build/packet/img/IMG_9906-Enhanced-NR.jpg",
    "iw": 2200,
