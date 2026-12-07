@@ -30,3 +30,7 @@ ledger.
 ## Where the material lives
 
 - Drive: *Archival Audit and Peer Review* node 08 — 'Electric Side 11:11' runtime alignment notes.
+
+## Open
+
+- One film or two with OUT OF NOTHING? Both hold Lotus House and the Phoenix. (ledger 04)

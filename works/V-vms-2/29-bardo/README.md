@@ -76,3 +76,8 @@ The same attending as BOOK OF LIFE no. 42.
 
 - Drive: *Bro.pdf* — 'Presentation 20', 51-page image deck titled BARDO with a PLUMAS section.
 - Upload: *My Movie 5* ends on the title card 'THE DETAILS FROM THE DEVIL' (BARDO's working title) — see no. 47.
+
+## Open
+
+- PLUMAS: section title, collage name, or a separate work? (ledger 10)
+- Three versions: 49-slide deck, 12-page spreads, 27-page sequence with seven scan insertions. The entry describes the 27-page sequence. (ledger 11)

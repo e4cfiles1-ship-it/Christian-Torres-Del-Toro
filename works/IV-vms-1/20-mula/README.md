@@ -62,3 +62,9 @@ EDEN no. 27.
 - The Ordeal: plate 13 ([mahy-am-ee], del Toro pp. 3–42, 49 works) and 'No scan exists' (MOOLAH X-rays, del Toro pp. 38–40).
 - Drive: *PAPI — Curatorial Proposal* §2.5 *Moolah* (spring scales, stretch-wrapped packages).
 - Dropbox: `/HIDDEN WORK/CUBA`.
+
+## Open
+
+- Dates and venue: BFA at UF with X-rays in 2014, vs New World School and 'Mula installation 2023'. (THE WORK ledger 01)
+- Two counts: single-use cameras by mula, and 30 cameras through Verizon customers with 23 back — one project or two? (ledger 02)
+- Hialeah Hospital: X-rays made where you were born; the line joining the two facts still needs your yes. (ledger 12)

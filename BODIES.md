@@ -107,7 +107,7 @@ Each folder: `README.md` (his catalogue text verbatim, where every source lives,
 - [U04 WAX](works/XI-unfiled/U04-wax/README.md) — 6 previews
 - [U05 TWO LENS](works/XI-unfiled/U05-two-lens/README.md) — 8 previews
 - [U06 STUDIO AND FETISH PORTRAITS](works/XI-unfiled/U06-studio-and-fetish-portraits/README.md) — 1 previews
-- [U07 AQUA](works/XI-unfiled/U07-aqua/README.md)
+- [U07 AQUA](works/XI-unfiled/U07-aqua/README.md) — 13 previews
 - [U08 SAN CRISTÓBAL](works/XI-unfiled/U08-san-crist-bal/README.md)
 - [U09 ANSWER ME](works/XI-unfiled/U09-answer-me/README.md)
 - [U10 PICK ME](works/XI-unfiled/U10-pick-me/README.md)

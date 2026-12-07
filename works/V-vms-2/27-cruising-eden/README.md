@@ -86,3 +86,8 @@ SCORED SONGS no. 54.
 ## Previews in this folder
 
 2 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+
+## Open
+
+- Which structure is current: the THE WORK entry (three acts, 108 images), the VMS 14-plate clock, or the prose book (The Palacio / Queer Time / The Ruins)?
+- 'Queer Time' as a movement title: keep, rename, or drop?

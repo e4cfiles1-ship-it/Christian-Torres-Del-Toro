@@ -32,3 +32,8 @@ the term it faces.
 ## Documents in this folder
 
 - `documents/The_Ordeal_A_Wall_Label.pdf`
+
+## Open
+
+- Is The Ordeal the ATLAS OF THE WONDERING MIND, or its own work?
+- Plate 12 prints the copycat line; it has to come out.

@@ -38,3 +38,7 @@ Same instrument as MULA no. 20: a camera handed over and recovered.
 
 - Memory: the children of the Miami Springs Inn sit with DE MULA's shared-camera projects.
 - The Ordeal (appendix): MIAMI SPRINGS INN listed as unplaced.
+
+## Open
+
+- Where the Sidewalk Ends and the Miami Springs Inn children — one project or two? (ledger 03)
