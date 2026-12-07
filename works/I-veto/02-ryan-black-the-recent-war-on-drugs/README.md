@@ -32,3 +32,7 @@ The written piece runs in the voice of my text THE FAITH OF A NATION no. 56.
 ## Previews in this folder
 
 2 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+
+## Documents in this folder
+
+- `documents/Ryan_Black_Plate.pdf`

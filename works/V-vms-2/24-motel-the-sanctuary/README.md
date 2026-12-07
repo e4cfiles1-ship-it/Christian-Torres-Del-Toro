@@ -31,7 +31,12 @@ the room can be rented again.
 - *This Place Is My Body* deck slides 2–10, 14, 17–19, 42–52, 63 and curated PDF ch. 01 'Sanctuary' pp. 4–11 and ch. 07 'Voyeur' pp. 41–48. Previews here, voyeur frames in `previews/voyeur/`.
 - Wall text, his poem signed C.Del Toro: 'I had a dream and You were in it… The maid must know our face.' (also in Drive *Chris.pdf*).
 - Drive: *PAPI* §2.3 (sanguine corridors, cyan regulation, room 222, the brass luggage cart under the shark painting).
+- Dec 7, 2026, Christian on these frames: "these are more about the hookers and the dpacez" [spaces]. The B&W prints here (deck slides 2–10) are Palacio frames, per his call the same day ("the others go in palacio"); the full-res versions are in 23. Slide 63 (room 222, the clock) is AQUA's El Público, Sin título.
 
 ## Previews in this folder
 
 29 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+
+## Open
+
+- The color room portraits (deck slides 14–19, 42–52): MOTEL (THE SANCTUARY) or 02 RYAN BLACK (portraits of sex workers)?
