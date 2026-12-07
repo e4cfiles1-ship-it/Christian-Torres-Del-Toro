@@ -46,3 +46,7 @@ first. The first person to really see this work will be María Martínez-Cañas.
 - Drive: *Archival Audit and Peer Review* node 68 — your Instagram posts from 2015 predate Sandretto's *Cines de Cuba* (2017–19). Pull the post dates.
 - The Ordeal plate 08 (Safari and del Toro pages, with Palacio).
 - Dropbox: `/HIDDEN WORK/CUBA`.
+
+## Open
+
+- Separate from MULA per your November note; the years shot are still not on record. (ledger 05)

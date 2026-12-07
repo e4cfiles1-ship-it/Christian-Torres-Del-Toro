@@ -39,3 +39,7 @@ Final form: a book.
 ## Previews in this folder
 
 4 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+
+## Open
+
+- Dates missing. (ledger 08)

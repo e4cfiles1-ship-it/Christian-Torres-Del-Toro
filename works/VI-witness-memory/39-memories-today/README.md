@@ -27,3 +27,7 @@ room is in the room.
 
 - Dropbox: Memories.Today folders, `/HIDDEN WORK/MEMORIES.TODAY`, *Memories Today Questionaire.pdf*, *memories.today.keynote1.key* (6 GB).
 - Drive: *Archival Audit* nodes 47–54 (Paula F. Howard's 2017 *Memories.Today* workbook).
+
+## Open
+
+- 30,000 people, not families. (ledger 07)

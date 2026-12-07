@@ -64,3 +64,7 @@ my own scale, ASA (Aquarian Synchronistic Alignment).
 - Drive PDFs: *Parallel_Archive_Joseph_Tamargo_Lineage* (best first-person telling; two copies), *Parallel_Archive_Dr_Joseph_Cambray_Submission*, *Parallel_Archive_Synchronicity_Research_Submission*; *Chris.pdf* (Presentation 4: 'The first image his mom sent me').
 - Drive: *Parallel Archive Comparison Analysis* (The Parallel Eye; evidence ladder; vellum facing pages), *Research Plan* (wave model, sonification C3–C8), *Archival Audit* (nodes 72–86), *The Contaminated Sanctuary* §III.
 - Flags: surname (Hernandez/Torres) and cause of death differ across docs; pair dates differ (Beach/Plastic). Vivian's contact details sit in two private files.
+
+## Open
+
+- Surname and cause of death unconfirmed; only christianh626 goes on the page. (ledger 09)

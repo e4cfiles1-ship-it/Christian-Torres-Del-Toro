@@ -22,3 +22,7 @@ Repeated forms or objects hide the letter. The reader has to find it.
 ## Where the material lives
 
 - Nothing found yet in Drive, Dropbox or the uploads. Memory and the catalogue entry are the record.
+
+## Open
+
+- Dates missing. (ledger 08)

@@ -32,3 +32,7 @@ serene face. What the charge-plate says is still open.
 ## Where the material lives
 
 - Drive: *AI Analysis of Personal Archives* (Sebastian, the IV lines, 'Begotten, and made'). Private file.
+
+## Open
+
+- Dates missing. (ledger 08)

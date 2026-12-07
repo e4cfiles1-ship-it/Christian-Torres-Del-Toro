@@ -12,6 +12,7 @@ Not numbered in THE WORK yet. Christian decides where it goes.
 - *This Place Is My Body* deck slide 34 and curated PDF ch. 04 pp. 27–30. Previews here.
 - The Ordeal plates 06–07 (sand body archive).
 - Drive: *Archival Audit* — sand and body-in-earth series (vs Wojnarowicz, *Face in Dirt*).
+- AQUA p. 13: the sand image is from *Federico y el Público* (2018). Is SAND MAN the Lorca production, or its own body? Ask.
 
 ## Previews in this folder
 

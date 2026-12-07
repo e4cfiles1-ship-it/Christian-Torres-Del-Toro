@@ -21,4 +21,4 @@ My role: creative director, lighting, makeup and costume.
 
 ## Where the material lives
 
-- Nothing found yet in Drive, Dropbox or the uploads. Memory and the catalogue entry are the record.
+- AQUA's last page (Dec 7 upload): in 2018 he made the visual identity, makeup and clothing, and photographed the production at Station 28, Miami, before Thalia Spanish Theatre, New York; he buried the actors in sand for *el teatro bajo la arena*. The sand image there may be the same set as U03 SAND MAN — ask.

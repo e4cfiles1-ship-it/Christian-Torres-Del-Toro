@@ -44,7 +44,20 @@ question to settle first.
 - Dropbox: `/HIDDEN WORK/MOTEL` — *MOTEL_OLD_EXPLORING IDENTITY.pdf* (38 MB), *MOTEL_NEW_EXPLORING IDENTITY.pdf* (218 MB), both Apr 2023, too large for the connector.
 - The Ordeal plate 08 triptych: Motel Series print 13×13 (Safari p.44), 'Unexpected' installed 08/11/2013 (Safari p.49), The Ruins of the Palacio (Safari p.9).
 - Drive part 3: motel4.jpg.
+- Upload (Dec 7): *PALACIO MOTEL — Residency, Fellowship & Curator Submission Packet (2026)*. Saved as `documents/DO_NOT_SEND_…` — see Open.
+- Upload (Dec 7): critique of the two diptychs IMG_9308 and IMG_9312 (motel facade beside broken glass on the red ledge; 9312 is the stronger pair). The broken-glass frame is deck slide 71 here.
+- Drive STUDIO CURATOR folder (15AM_Pkpx5wpZ3HS8X_ZcbEWDtPbOlfK6): `01_SECTION_I` motel*.jpg (9 pulled; motel0.jpg 36 MB too big) and `motel_extended_plates` (25 pulled). Three states of the place: the open motel in color (IMG_76xx–77xx), the damaged darkroom prints photographed Feb 11, 2014, and the ruins (IMG_98xx–99xx, incl. the broken glass on the red ledge, IMG_9906/9907). Variant pairs to cut to one or three: IMG_7716/7717, IMG_7718/7719, motel11/motel111, IMG_9876/9877.
 
 ## Previews in this folder
 
-8 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+42 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+
+## Documents in this folder
+
+- `documents/DO_NOT_SEND_Palacio_Motel_Submission_Packet_2026.pdf`
+- `documents/Diptych_critique_IMG_9308_IMG_9312.pdf`
+
+## Open
+
+- First year: María's assignment Feb 10, 2012; birthday visits 2013–2024. Both kept. (ledger 06)
+- The Dec 2026 submission packet is not yours to send: it signs you Christian Torres, uses 'queer survival', names Rooms 06, 16 and 23 and a Chair In / Chair Out arc I can't find anywhere else in your archive (confirm or strike), cuts the broken-glass frames, and drops your twelve locked words. Keep it only as a record.

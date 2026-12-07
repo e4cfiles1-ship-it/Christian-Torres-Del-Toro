@@ -38,3 +38,7 @@ turnaround art for both characters.
 ## Previews in this folder
 
 1 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+
+## Open
+
+- My Movie 5: is it CORNEA, or BARDO ('The Details from the Devil')?

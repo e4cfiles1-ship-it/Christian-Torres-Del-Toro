@@ -36,3 +36,7 @@ Jon. Another is a close-up of the Arc de Triomphe.
 ## Previews in this folder
 
 7 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+
+## Open
+
+- Dates missing. (ledger 08)
