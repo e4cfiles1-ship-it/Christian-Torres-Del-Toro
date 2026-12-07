@@ -1,0 +1,265 @@
+{
+ "plates": [
+  {
+   "n": 1,
+   "sec": "I · The motel, open",
+   "path": "/home/claude/build/packet/img/motel0.jpg",
+   "iw": 2200,
+   "ih": 822,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "motel/motel0.jpg (8856 px pano)",
+   "why": "The whole place at once: sign, office, lot, the road."
+  },
+  {
+   "n": 2,
+   "sec": "I · The motel, open",
+   "path": "/home/claude/build/packet/img/IMG_7692-3.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "motel/IMG_7692-3.jpg",
+   "why": "Under the canopy into the courtyard; two men walking in."
+  },
+  {
+   "n": 3,
+   "sec": "I · The motel, open",
+   "path": "/home/claude/build/packet/img/IMG_7699-3.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "booook/IMG_7699-3.jpg",
+   "why": "Rooms 28 and 29, people below."
+  },
+  {
+   "n": 4,
+   "sec": "I · The motel, open",
+   "path": "/home/claude/build/packet/img/IMG_7717-3.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "motel/IMG_7717-3.jpg",
+   "why": "Two beds made, towel swans: the room reset for the next hour."
+  },
+  {
+   "n": 5,
+   "sec": "I · The motel, open",
+   "path": "/home/claude/build/packet/img/IMG_7719-2.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "motel/IMG_7719-2.jpg",
+   "why": "Two chairs at the blinds."
+  },
+  {
+   "n": 6,
+   "sec": "I · The motel, open",
+   "path": "/home/claude/build/packet/img/IMG_7755.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 9, 2014",
+   "src": "booook/IMG_7755.jpg",
+   "why": "Cups wrapped in plastic, the yellow wall."
+  },
+  {
+   "n": 7,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/motel111.jpg",
+   "iw": 2197,
+   "ih": 2200,
+   "cap": "Palacio Inn, Hialeah, print  ·  by February 2014",
+   "src": "motel/motel111.jpg",
+   "why": "Suitcases on the walkway: someone arriving or leaving."
+  },
+  {
+   "n": 8,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/motel44.jpg",
+   "iw": 1736,
+   "ih": 1816,
+   "cap": "Palacio Inn, Hialeah, print  ·  by February 2014",
+   "src": "motel/motel44.jpg",
+   "why": "A door, number reversed."
+  },
+  {
+   "n": 9,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/motel55.jpg",
+   "iw": 2189,
+   "ih": 2200,
+   "cap": "Palacio Inn, Hialeah, print  ·  by February 2014",
+   "src": "motel/motel55.jpg",
+   "why": "The door at the end of the balcony."
+  },
+  {
+   "n": 10,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/motel33.jpg",
+   "iw": 1736,
+   "ih": 1816,
+   "cap": "Palacio Inn, Hialeah, print  ·  by February 2014",
+   "src": "motel/motel33.jpg",
+   "why": "The housekeeping cart: who clears the room."
+  },
+  {
+   "n": 11,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/motel22.jpg",
+   "iw": 2103,
+   "ih": 2200,
+   "cap": "Palacio Inn, Hialeah, print  ·  by February 2014",
+   "src": "motel/motel22.jpg",
+   "why": "The courtyard from the stair."
+  },
+  {
+   "n": 12,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/xxx25.jpg",
+   "iw": 1052,
+   "ih": 1051,
+   "cap": "Palacio Inn, Hialeah, print  ·  by February 2014",
+   "src": "motel/xxx25.jpg",
+   "why": "The bed after."
+  },
+  {
+   "n": 13,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/motel4.jpg",
+   "iw": 1311,
+   "ih": 2200,
+   "cap": "Palacio Inn, Hialeah, contact strip  ·  by February 2014",
+   "src": "motel/motel4.jpg",
+   "why": "Contact strip: process, not only finished frames."
+  },
+  {
+   "n": 14,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/20140211_134848.jpg",
+   "iw": 2200,
+   "ih": 1650,
+   "cap": "Damaged print  ·  photographed February 11, 2014",
+   "src": "motel/20140211_134848.jpg",
+   "why": "The sign print, damaged."
+  },
+  {
+   "n": 15,
+   "sec": "II · The prints",
+   "path": "/home/claude/build/packet/img/20140211_134911-Pano.jpg",
+   "iw": 2200,
+   "ih": 958,
+   "cap": "Damaged prints  ·  photographed February 11, 2014",
+   "src": "motel/20140211_134911-Pano.jpg",
+   "why": "The stair and the bed prints, damaged, side by side."
+  },
+  {
+   "n": 16,
+   "sec": "III · The ruin",
+   "path": "/home/claude/build/packet/img/IMG_9866.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 10, 2024",
+   "src": "booook/IMG_9866.jpg",
+   "why": "Back on the birthday: the same brick pillars, a window punched through."
+  },
+  {
+   "n": 17,
+   "sec": "III · The ruin",
+   "path": "/home/claude/build/packet/img/IMG_9854-Enhanced-NR.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 10, 2024",
+   "src": "booook/IMG_9854-Enhanced-NR.jpg",
+   "why": "A headboard left on a green wall, glass on the floor."
+  },
+  {
+   "n": 18,
+   "sec": "III · The ruin",
+   "path": "/home/claude/build/packet/img/IMG_9898.jpg",
+   "iw": 2200,
+   "ih": 1466,
+   "cap": "Palacio Inn, Hialeah  ·  February 10, 2024",
+   "src": "booook/IMG_9898.jpg",
+   "why": "The table overturned, the bedspreads on the floor."
+  },
+  {
+   "n": 19,
+   "sec": "III · The ruin",
+   "path": "/home/claude/build/packet/img/IMG_9877-Enhanced-NR.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 10, 2024",
+   "src": "IMG_9877-Enhanced-NR.jpg",
+   "why": "The bathroom wall opened to the pipes."
+  },
+  {
+   "n": 20,
+   "sec": "III · The ruin",
+   "path": "/home/claude/build/packet/img/IMG_9900-Enhanced-NR.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 10, 2024",
+   "src": "IMG_9900-Enhanced-NR.jpg",
+   "why": "The pink bathroom, gutted."
+  },
+  {
+   "n": 21,
+   "sec": "III · The ruin",
+   "path": "/home/claude/build/packet/img/IMG_9906-Enhanced-NR.jpg",
+   "iw": 2200,
+   "ih": 1467,
+   "cap": "Palacio Inn, Hialeah  ·  February 10, 2024",
+   "src": "IMG_9906-Enhanced-NR.jpg",
+   "why": "Glass on the red ledge."
+  }
+ ],
+ "BIO": "Christian Torres del Toro received a first camera at ten and was working as a photographer by fourteen. Torres del Toro holds a BFA in Photography from the University of Florida, studied with María Martínez-Cañas, and works with a Calumet 4x5 view camera lent by Joseph Tamargo, shooting black and white in camera. Alongside the studio practice, Torres del Toro is a licensed funeral director, an educator, and the founder of 99X, a nonprofit serving foster youth and children of incarcerated parents.",
+ "REC": [
+  [
+   "2012",
+   "First visit to the Palacio Inn, Okeechobee Road, Hialeah, on a February 10 assignment from María Martínez-Cañas."
+  ],
+  [
+   "2013",
+   "MOTEL (THE SANCTUARY), silver gelatin photographs."
+  ],
+  [
+   "2013–2024",
+   "Returns to the Palacio Inn each year on February 10, the artist’s birthday."
+  ],
+  [
+   "2014",
+   "Color photographs of the Palacio in operation (camera date February 9, 2014)."
+  ],
+  [
+   "2018",
+   "Federico y el Público (García Lorca), Miami: creative director; lighting, makeup and costume; production photographs."
+  ],
+  [
+   "2024",
+   "Photographs of the Palacio in ruin (camera date February 10, 2024)."
+  ],
+  [
+   "2025–2026",
+   "Co-designed and taught a photography and visual-literacy curriculum, Hubert O. Sibley, Miami-Dade."
+  ],
+  [
+   "2026–2027",
+   "Mentor, Oolite Arts Teen Residency, October 6, 2026 – April 3, 2027."
+  ],
+  [
+   "2026",
+   "THE WORK: a catalogue of the practice, 64 bodies of work in ten sections (November 27)."
+  ]
+ ],
+ "ALSO": [
+  "Founder, 99X.",
+  "Founder, Memories.Today: about 30,000 viewers during the COVID-19 pandemic.",
+  "MULA (BFA project): single-use cameras sent to anonymous photographers in Cuba.",
+  "Installation photograph of a Felix Gonzalez-Torres candy work, published with credit on the Felix Gonzalez-Torres Foundation website."
+ ],
+ "Q1": "A Book of Hours on the Palacio Inn, a motel on Okeechobee Road in Hialeah. A February 10, 2012 tourism assignment from María Martínez-Cañas first brought me there. I returned on my birthday as my world narrowed, until this by-the-hour space became the only place I called sanctuary. The Palacio Inn was destroyed on my birthday.",
+ "Q2": "Destruction does not end the image. It changes what the image is. In Body by Proxy the place and the body stand in for each other — proxies for absence, control, damage, endurance, and the attempt to recover authorship.",
+ "W12": "01 Void · 02 Fear · 03 Waste · 04 X-ray · 05 Breath · 06 Focus · 07 Jump · 08 Teach · 09 Follow · 10 Photo · 11 Violence · 12 Loyal",
+ "CONTACT": "chris2cheese@aol.com  ·  @chris2cheese",
+ "NAME": "Christian Torres del Toro",
+ "cover": "/home/claude/build/packet/img/IMG_9906-Enhanced-NR.jpg"
+}
