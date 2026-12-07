@@ -38,7 +38,7 @@ Each folder: `README.md` (his catalogue text verbatim, where every source lives,
 - [20 MULA](works/IV-vms-1/20-mula/README.md)
 - [21 CIEN CINES CUBANOS](works/IV-vms-1/21-cien-cines-cubanos/README.md)
 - [22 X2 / X²: TWO CHRISTIANS](works/IV-vms-1/22-x2-x2-two-christians/README.md)
-- [23 PALACIO](works/IV-vms-1/23-palacio/README.md) — 42 previews
+- [23 PALACIO](works/IV-vms-1/23-palacio/README.md) — 68 previews
 
 ## V · VISUAL MYTHOLOGY SYSTEM / II
 
@@ -102,9 +102,9 @@ Each folder: `README.md` (his catalogue text verbatim, where every source lives,
 ## XI · UNFILED (has material, no number in THE WORK yet)
 
 - [U01 PROMETHEUS](works/XI-unfiled/U01-prometheus/README.md) — 3 previews
-- [U02 PLASTIC / BODY PROXY](works/XI-unfiled/U02-plastic-body-proxy/README.md) — 15 previews
+- [U02 PLASTIC / BODY PROXY](works/XI-unfiled/U02-plastic-body-proxy/README.md) — 21 previews
 - [U03 SAND MAN](works/XI-unfiled/U03-sand-man/README.md) — 3 previews
-- [U04 WAX](works/XI-unfiled/U04-wax/README.md) — 6 previews
+- [U04 WAX](works/XI-unfiled/U04-wax/README.md) — 7 previews
 - [U05 TWO LENS](works/XI-unfiled/U05-two-lens/README.md) — 8 previews
 - [U06 STUDIO AND FETISH PORTRAITS](works/XI-unfiled/U06-studio-and-fetish-portraits/README.md) — 1 previews
 - [U07 AQUA](works/XI-unfiled/U07-aqua/README.md) — 13 previews

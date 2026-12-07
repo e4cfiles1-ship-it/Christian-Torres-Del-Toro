@@ -16,4 +16,4 @@ Not numbered in THE WORK yet. Christian decides where it goes.
 
 ## Previews in this folder
 
-15 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+21 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
