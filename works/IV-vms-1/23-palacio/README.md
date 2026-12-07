@@ -51,7 +51,7 @@ question to settle first.
 
 ## Previews in this folder
 
-68 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
+70 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
 
 ## Documents in this folder
 
