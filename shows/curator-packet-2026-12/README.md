@@ -13,3 +13,4 @@ Left out on purpose, his call to add: the de la Cruz Collection, Van Gogh (Olymp
 - `Torres_del_Toro_AQUA_Curator_Packet.pptx` (+ `.pdf`): AQUA in the same system, 16 slides, your finals in your order. Built with `tools/aqua_pptx.js`.
 - `*_Palacio_Curator_Packet_v3.pptx` (+ `.pdf`): current Palacio, 24 plates (adds bed1, IMG_7728, IMG_7721).
 - `*_AQUA_Curator_Packet_v2.pptx` (+ `.pdf`): current AQUA, color lockers at plate 04.
+- `Torres_del_Toro_MOTEL_The_Sanctuary_Packet.pptx` (+ `.pdf`): MOTEL (THE SANCTUARY) as one body, 59 slides: I The motel (Palacio), II The rooms, III The bathhouse, the locker (AQUA), IV The stall. Built with `tools/motel_pptx.js`.

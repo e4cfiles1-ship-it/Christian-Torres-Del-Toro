@@ -16,7 +16,7 @@ LEDGER={20:["Dates and venue: BFA at UF with X-rays in 2014, vs New World School
 30:["Dates missing. (ledger 08)"],28:["Dates missing. (ledger 08)"],31:["Dates missing. (ledger 08)"],38:["Dates missing. (ledger 08)"],22:["Surname and cause of death unconfirmed; only christianh626 goes on the page. (ledger 09)"],
 29:["PLUMAS: section title, collage name, or a separate work? (ledger 10)","Three versions: 49-slide deck, 12-page spreads, 27-page sequence with seven scan insertions. The entry describes the 27-page sequence. (ledger 11)"],
 27:["Which structure is current: the THE WORK entry (three acts, 108 images), the VMS 14-plate clock, or the prose book (The Palacio / Queer Time / The Ruins)?","'Queer Time' as a movement title: keep, rename, or drop?"],
-"U07":["Not numbered in THE WORK. It reads finished: give it a number?"],
+"U07":["Not numbered in THE WORK. It reads finished: give it a number?"],24:["The color room portraits (deck slides 14–19, 42–52): MOTEL (THE SANCTUARY) or 02 RYAN BLACK (portraits of sex workers)?"],
 "U01":["Master file of The Hanged Man still needed (the preview is the 704×1000 screen file).","The laser image is iStock/Getty (da-kuk): license it or shoot your own before printing."],
 47:["My Movie 5: is it CORNEA, or BARDO ('The Details from the Devil')?"],36:["Is The Ordeal the ATLAS OF THE WONDERING MIND, or its own work?","Plate 12 prints the copycat line; it has to come out."]}
 def readme(k):
