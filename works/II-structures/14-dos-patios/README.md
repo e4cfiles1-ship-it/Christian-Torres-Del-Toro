@@ -30,3 +30,4 @@ only on request.
 ## Where the material lives
 
 - Claude Project: *Dos patios*.
+- Drive STUDIO CURATOR folder: *99X & DOS PATIOS — Grant & Institutional Funding Proposal (2026–27)*, Program B: two patios, Encounter & Observation and Making & Exhibition; youth photography, AI literacy, free public shows in Hialeah. See 03 99X for the open questions on that doc.

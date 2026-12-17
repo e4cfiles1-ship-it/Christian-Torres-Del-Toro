@@ -40,3 +40,4 @@ The board belongs to this work and stays out of the Oolite Thursdays.
 ## Where the material lives
 
 - Drive: *Research Plan Refinements and Execution* — Critical Aesthetic Pedagogy, the Community Chest cards CC-01 to CC-07, the golden sword, Beyoncé-at-GO, the tetrahedron (Monroe, Diana, Spears, Houston).
+- Drive Topic Reports folder: *Spatial Liturgy* §3: armed school officers vs social workers after SB 7026, the arrest of six-year-old Kaia Rolle, the Baker Act used on children. AI-written research; quotes and figures need their sources before use.

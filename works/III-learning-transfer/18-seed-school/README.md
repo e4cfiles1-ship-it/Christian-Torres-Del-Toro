@@ -37,3 +37,4 @@ invisible once the work holds.
 ## Where the material lives
 
 - Drive: *AI Analysis of Personal Archives* — Lizzie Magie, *Blacks & Whites*, 'Bitch better have Magie's rig back'.
+- Drive Topic Reports folder: *Spatial Liturgy* §7: Magie's *Landlord's Game* (1903/1904), its two rule sets, Darrow and Parker Brothers. The 99X grant proposal restores the same game (Houses and Schools, never Hotels).

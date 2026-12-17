@@ -12,7 +12,7 @@ Not numbered in THE WORK yet. Christian decides where it goes.
 - *This Place Is My Body* deck slides 20–33, 35 and curated PDF ch. 03 pp. 19–26. Previews here.
 - Drive: *BODY PROXY — Artist Lecture & Critique* (CVS and Navarro bags; Descent from the Cross; Rubens, Caravaggio; the 21-page PDF edit).
 - The Ordeal plates 01, 04, 09, 12 (Untitled-174 pages).
-- Drive STUDIO CURATOR folder `02_SECTION_II`: plastic7.jpg pulled; plastic, plastic1, 4, 6, 12, sharpp (21 MB) still there.
+- Drive STUDIO CURATOR folder `02_SECTION_II`: plastic, plastic1, 4, 6, 7, 12 and x5 are pulled (`previews/drive-studio-*`; the plastic set's files are dated Jul 9, 2021 with no camera recorded; x5 has a camera date of Mar 14, 2014). `sharpp.jpg` (21 MB) is over the connector limit and still only in Drive.
 
 ## Previews in this folder
 

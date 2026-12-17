@@ -43,3 +43,9 @@ It supplies the witness and wound material behind BEST FOOT FIRST no. 49.
 - Drive: *The Brilliant Blue Book — Foreword (Full Density Master)* — finished; gold for the origin chapter.
 - Drive (Untitled folder, 2026-07-25): FINAL DRAFT.pdf (text in `sources/brilliant_blue_book_final_draft.txt`), New Draft Blue Field.pdf, FINAL Quiet Door merged.pdf, Part II EVERYTHING Loosely Tied.docx.
 - Drive: *Research Plan Refinements and Execution* — the 99 Protocol math.
+- Drive STUDIO CURATOR folder: *SHOWS, BOOKS & PRESENTATIONS* Book 3 gives a 'locked' order: Case for Systemic Reform → Preface: The Witness and the Wound → Freire Interlude → The 99 Protocol → The Repayment. *The Denominator Is the Policy* and *CIVIC RESEARCH & POLITICAL STUDIES* call themselves companion volumes.
+- Drive Topic Reports folder: *Spatial Liturgy* §7 reads *Liber Caeruleus Novus* against Jung's *Liber Novus*.
+
+## Open
+
+- Which order is the book's: the FINAL DRAFT's (Foreword, then The Broken Contract through Call On Me) or the STUDIO CURATOR doc's 'locked' one?
