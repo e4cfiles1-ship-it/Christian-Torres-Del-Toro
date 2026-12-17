@@ -46,7 +46,15 @@ first. The first person to really see this work will be María Martínez-Cañas.
 - Drive: *Archival Audit and Peer Review* node 68 — your Instagram posts from 2015 predate Sandretto's *Cines de Cuba* (2017–19). Pull the post dates.
 - The Ordeal plate 08 (Safari and del Toro pages, with Palacio).
 - Dropbox: `/HIDDEN WORK/CUBA`.
+- Drive STUDIO CURATOR folder `04_SECTION_IV`: five frames pulled Dec 16 into `previews/drive-studio-*`: Cine Cosmos (two passers-by under the peeling star sign), La Rampa beside the Milan with the green taxi, the Payret marquee, the gutted arch on Neptuno, and the theater with the *Ecos* poster and a man in silhouette. Camera dates (Canon 5DS R): March 1–10, 2016.
+- Still only in Drive, over the connector's 10 MB limit: `MASTER_41MB_cosmos_cine.jpg` (the full-size Cosmos) and `MASTER_41MB_cuba046.jpg` (not seen yet).
+
+## Previews in this folder
+
+5 small JPEGs (long side ≤ 1400 px) in `previews/`. Screen copies for curating, not print files.
 
 ## Open
 
 - Separate from MULA per your November note; the years shot are still not on record. (ledger 05)
+- The five Drive frames carry camera dates of March 1–10, 2016. The Archival Audit puts your first Cines posts on Instagram in 2015. Was there an earlier trip, or is 2016 the year?
+- The *Ecos* frame is a theater front, not a cinema. In or out of CIEN CINES?

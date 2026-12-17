@@ -161,3 +161,74 @@ Same telling as the Tamargo dossier, dated "In 2014", plus three questions for C
 ### The Brilliant Blue Book — FINAL DRAFT.pdf (2026-07-20, in "Untitled folder")
 *Liber Caeruleus Novus — A Manual for the 99*, about 20,500 words. Foreword "The Witness and the Wound", then seven chapters: The Broken Contract; The Body Inside the Budget; The Bond (Florida's public money and someone else's war); The Mirror and the Machine; The Social Clitoris; The Engagement Machine; Call On Me. Full text saved as `sources/brilliant_blue_book_final_draft.txt`.
 - GOLD: for the art book, only the origin material, and the *Full Density Master* foreword is the stronger telling. The manual itself is its own book (civic and political), not part of the body-of-work PDF.
+
+---
+
+## Batch 3 — STUDIO CURATOR folder and Topic Reports folder (read in full Dec 16, 2026)
+
+Every doc here is AI-written: the STUDIO CURATOR docs are one AI's synthesis of your archive (Dec 6, built on your 55 Gemini notebooks), and the Topic Reports are two research reports (Dec 9). Read them as proposals and research, not as your decisions. Inventory and where each file went: `drive_studio_curator.md`.
+
+### MASTER CROSS-ARCHIVE RECORD (Dec 6)
+One-file summary of the rest. The engine: four operations (detect the erasure, select a load-bearing object, distribute meaning across a counted lattice, install a surviving witness) on the seven-step Wound Returns cycle. A preservation standard: PDF/A for print documents, TIFF 300+ dpi still masters with JPEG/PNG access copies, WAV/MOV for sound and video, 3-2-1 backup, one metadata sheet tracking participants, title, date, project, medium, rights and youth-consent status. The 64 entries one line each. Summaries of the 90-node audit, the Surfside / July 4 / nine-ring call thread, the civic money audits, the shelter and hostility records. Closes on an open recovery queue: the AT&T "The Director Will Call" ticket screenshot, the "Talk to a Christian" call log, EXIF for the early chains/heels plates (ID 05) and the Lady Gaga "Disease" frames (ID 67), the Blake record, the Norma Jeane quote, four audio files, the Paula F. Howard screenshot, memories.today WHOIS 2015–2020; open slots in Cruising Eden, Cines years, PLUMAS, and dates for nos. 28, 30, 31, 38.
+- GOLD: the preservation standard and the recovery queue, as working lists.
+- Flag: carries personal health and injury events and named officials. Private record only.
+
+### THE COMPLETE CATALOGUE (Nov 27, Google Doc)
+A text copy of THE WORK: same 64 entries, same numbers, same ten sections, same ledger and "Deliberately Out" list, at about half the words of the PDF. The PDF in `catalogue/` stays the spine.
+- Flag: "Under all of it" carries the copycat line.
+
+### UNIFIED CROSS-ARCHIVE MASTER INDEX & RECOVERY LEDGER (V1) and (V2)
+The same synthesis twice; V2's own note says it was made because the AI could not edit V1 in place. Holds the crosswalk of your 55 Gemini notebooks to the ten sections (copied into `drive_studio_curator.md`), the 90-node audit and its six-test stack, the OOLIGHT 46-session runway E-9 to E+1, Cruising Eden / SCAN0005 / Dos Patios production notes, the preservation standard, the verification queue.
+- Use V2. V1 is superseded by its own note.
+
+### MASTER CURATORIAL DOSSIER (Dec 6)
+Five "rooms", each with a "finalized" statement and a "locked" edit, plus four quarantined "side pockets". Room 1 Palacio: 8 plates (Room 06, Chair In, Bed, Ashtray, Chair Out, Keys, Cleaning Cart, Installation), ten real motel keys and a chair; broken-glass prints cut. Room 2 Cruising Eden: 108 slots, The Palacio 24 / Queer Time 72 / The Ruins 12, frozen covers. Room 3 Two Christians: 10 pairs and 2 unpaired frames. Room 4 the counter-archive: a sound bench (*An And on a Tuesday*, *Alejandro / Christian Me Dijo*, *Col Mio Nome*, *Negative Cards 6*), *PHOTOPHOBIA*, *Bullet Rain / Stained Glass & Bullet Pile*, *PAPI — An Indictment*, the budget charts. Room 5 civic: the 99X Board, Dos Patios, OOLIGHT. Opening line of its statement: "I make X-rays of rooms people are trained to walk past", built on your "X-rays, not cries".
+- Flags: Room 1 repeats the DO_NOT_SEND packet's problems (Rooms 06/16/23, Chair In / Chair Out, none of the twelve locked words, the broken glass cut); the repo's current Palacio is the Dec 7 packet v3. "queer" three times. Cruising Eden cover "Christian Torres · Eden". Prints the other Christian's surname and years. Uses the de la Cruz Collection as its "operating standard". The civic bio signs you "Christian Torres". Every "lock" here is the AI's.
+
+### SHOWS, BOOKS & PRESENTATIONS (Dec 6)
+A pitch menu. Shows: Palacio (8 prints, 10 motel keys under plate 06, a salvaged chair facing *Chair In*); Two Christians (an opening walk-through with Tamargo, Martínez-Cañas and Vivian); *X-Rays on a Tuesday* (the counter-archive room); *This Place Is My Body / Del Toro* (12 plates in a clamshell box). Books: Cruising Eden (8x10, sewn, Mack / Aperture / Loose Joints or 250 self-published), a 32-page Palacio reader, the Blue Book civic edition, *The Theoretical Codex & 87 Figures in My Sky*. Decks: a 15-slide studio visit, a 45-minute lecture, a 12-slide funder deck.
+- GOLD: the studio-visit and lecture shapes, as templates.
+- Flags: the Palacio plan as above; the Blue Book order it "locks" is not the FINAL DRAFT's; Vivian named in a public program; de la Cruz leaned on.
+
+### THEMATIC & CONTEXTUAL DOSSIER (Dec 6)
+A field guide for curators and interviewers: the "X-rays, not cries" axis; places (699 E Okeechobee, the Managua and Holguín housekeepers, 14 NE 167th, the Havana palaces Payret, Neptuno, Astral, Edison, Cosmos, Arenal, La Rampa, the 49th Street Verizon counter); lineage (Martínez-Cañas's "Revelation by Subtraction" and the wait / enter / read / leave discipline, Tamargo, Félix, Wojnarowicz, Weems, Wall, Eggleston, Carvajal and Bang Larsen); five material signatures; studio sayings ("A strong single image may be the wrong image for the room", "audit the denominator").
+- Flags: "queer ruins" (on Wojnarowicz); says your Félix images were used in coverage of a May 2024 Christie's $13.6M sale. Needs paper.
+
+### 99X & DOS PATIOS — Grant & Institutional Funding Proposal (2026–27) (filed in Section V)
+An $85,000, 12-month pilot. Program A, the 99X Miami Board: Magie's Landlord's Game on Medina's four sides (Self, Imagination, Relationships, Professionalism), Houses and Schools only, the Free Parking Car Show, the Vizcaya Field Operation with Kikimora Studio performers at $700 a character. Program B, Dos Patios. A track-record section, the E-9 to E+1 runway, a six-line budget ($36,000 lead artist; $14,000 guest artists; $12,000 cameras; $11,000 print and show; $7,000 youth stipends; $5,000 transport and documentation), 24–30 youth, two free shows.
+- GOLD: the program design and budget shape.
+- Flags: signs "Christian Torres"; de la Cruz leaned on; "accepted into the Foundation archive", "$2M+", "#2 USA Today 10Best" need paper; the Oolite cohort is "11th- and 12th-grade" here and seven 16-year-olds elsewhere.
+
+### Cruising Eden — Working Manuscript Copy, and Side-Pocket A — Theoretical Codex
+The Nov 4 prose split in two: Sections I–V (The Okeechobee Lattice, the Bathhouse Loop, the Craigslist sessions, the Studio Audit, The Emergence) as the book's text; Sections VI–IX (Mnemosyne, the black hole, the five plates, 137 and the Unus Mundus) moved to a "side pocket" for a later codex.
+- Flags: both bylined "Christian Torres Eden"; Side-Pocket A has "queer" once. The split was the AI's call.
+
+### PALACIO MOTEL — Residency, Fellowship & Curator Submission Packet
+The same text as `works/IV-vms-1/23-palacio/documents/DO_NOT_SEND_…` (97% match). Flags as filed there.
+
+### Days to Harm — Master Forensic Binder (Google Doc) and The Denominator Is the Policy — v3
+*Days to Harm* is the Drive copy of the binder PDF in 04 TOO FAR GONE, about 80% the same wording. *The Denominator* is its companion: Florida public money against domestic services, 2018–2026. The Rating Floor (HB 669), the ADAP 2026 arc, teacher pay, universal vouchers (with a disclosed $27,354,690 gap between the program totals), tourism and the arts veto, GEO Group pay ratios (59 to 1 and 272 to 1 reconciled), City of Miami pay, the vetoed prison bill, a master ledger, a steelman-and-rebuttal section, a citation audit.
+- GOLD: the three-tier evidence rule and the steelman section.
+- Flag: names officials and executives; every figure gets checked against its source before anything is published (same rule as the binder).
+
+### CIVIC RESEARCH & POLITICAL STUDIES
+Companion to the catalogue and the Blue Book: the "mystery meat" rule (when a public number and lived reality disagree, audit the denominator and ask for the contract); Israel bond holdings under Fla. Stat. 218.415; state spending ratios, private prisons and executive pay; vouchers and religious-school money; local vetoes, custody and Surfside; Chapter 119 public-records portals and the Gemini / NotebookLM sources.
+- Flag: names living officials. Research record, not show text.
+
+### SUPPLEMENTAL ARCHIVE ADDENDUM — Shelter, Anti-Gay Hostility, 3rd-Party Audits
+The shelter intervention (14 volunteers, 14 dogs, the 14-day freeze), the recorded gala slur and the bias record, unpaid labor and third-party value capture.
+- Flag: private. Allegations about named people stay out of show documents. The shelter story can go public through *Count on Me* or *The New World Map* if you want it there.
+
+### EVIDENCE & EXTRACTION LEDGER — Exhibition Hub, AT&T, Verizon & Institutional Accountability
+Seven "cases" (Exhibition Hub and the Van Gogh model; AT&T sales codes and the final warning; Verizon 49th Street; an ex-partner and the destroyed Epson V750; a youth nonprofit and the cancelled $80K role; the NWSA Rising Stars flyer; state and county budgets) and a "fastest payout" checklist.
+- Flag: a legal-leverage file with allegations about named people and companies. Private. It belongs with the AT&T claim and a lawyer, not with the archive's public side.
+
+### Spatial Liturgy — Investigative & Art Lineage Reports (Topic Reports, Dec 9)
+Seven reports. 1: sex-offender buffer zones (state 1,000 ft, Miami-Dade 2,500 ft), the Julia Tuttle Causeway camp 2006–10, the 2400 N Federal Hwy reporting site, set against underfunded domestic-violence shelters. 2: Florida's PrEP delay, 2012–2018. 3: armed school officers vs social workers after SB 7026, the arrest of Kaia Rolle, the Baker Act on children. 4: the $32M arts veto against the Fringe grants. 5: GEO Group's political giving and the "Alligator Alcatraz" detention contracts. 6: Miami-Dade's proposed $40M nonprofit cut. 7: a lineage from Félix (*Portrait of Ross in L.A.*, *Death by Gun*) through Wojnarowicz's Rimbaud mask to you, Jung's *Red Book* and the Blue Book, Magie's *Landlord's Game*, and "the 59 kids in the Hialeah fountain".
+- Reports 1–6 extend the spatial-exclusion part of your *Research Plan Refinements*: research for Too Far Gone, It's 7AM, Ryan Black (the PrEP delay) and the Blue Book.
+- Flags: "queer" five times, including the lineage it places you in; writes about you in third person as "Christian Torres". It credits you with a "Portrait with Cigarette" series and a "cigarette-passing sequence" between two bodies in motel rooms and underpasses. Your *Contaminated Sanctuary* does list Plate I.3 *Portrait with Cigarette* (4x5 silver gelatin, 2014); the passing "sequence" as a recurring performance is the report's description, unconfirmed. "The 59 kids in the Hialeah fountain" is called a "historic image" with no source: is it yours? It quotes named living people (the officer in the Kaia Rolle arrest, the governor on the Fringe festivals); check each quote against the record. Figures (93–97% of housing excluded, 3,639 officers vs 1,414 social workers, $573M) need their sources before use.
+- Not in the Ryan Black README yet: that file is open in PR #6.
+
+### Hebrew Chef — Florida Governance & Financial Reports (Topic Reports, Dec 9)
+Five reports: the Fisher Island fuel depot ($180M purchase, $400M buyback talks, eminent domain); the 2019 Israel trade mission and who paid for it; Hope Florida, its chair's company and its state contracts; the $10M from the Centene Medicaid settlement routed through the Hope Florida Foundation, and the later repayment; $4M of opioid-settlement money on state ads during the Amendment 3 fight.
+- Flag: specific allegations about named living people (officials, an executive and his company). Under your rule none of it goes into a show document; it stays research until each claim is sourced. "Hebrew Chef" is not in THE WORK: which work is it for?

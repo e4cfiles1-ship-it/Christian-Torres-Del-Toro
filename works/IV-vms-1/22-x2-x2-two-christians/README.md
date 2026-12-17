@@ -64,7 +64,9 @@ my own scale, ASA (Aquarian Synchronistic Alignment).
 - Drive PDFs: *Parallel_Archive_Joseph_Tamargo_Lineage* (best first-person telling; two copies), *Parallel_Archive_Dr_Joseph_Cambray_Submission*, *Parallel_Archive_Synchronicity_Research_Submission*; *Chris.pdf* (Presentation 4: 'The first image his mom sent me').
 - Drive: *Parallel Archive Comparison Analysis* (The Parallel Eye; evidence ladder; vellum facing pages), *Research Plan* (wave model, sonification C3–C8), *Archival Audit* (nodes 72–86), *The Contaminated Sanctuary* §III.
 - Flags: surname (Hernandez/Torres) and cause of death differ across docs; pair dates differ (Beach/Plastic). Vivian's contact details sit in two private files.
+- Drive STUDIO CURATOR folder: *MASTER CURATORIAL DOSSIER* Room 3 and *SHOWS, BOOKS & PRESENTATIONS* Show 2 set a '12-unit wall' (10 pairs, the two unpaired frames by him), cutting Overpasses, Windmills, Bananas, the Double Elvis, Galleries and Bound/Offered; plus a vitrine with a Calumet 4x5 and a printed provenance timeline.
 
 ## Open
 
 - Surname and cause of death unconfirmed; only christianh626 goes on the page. (ledger 09)
+- Those two docs print his full name and years (1991–2018) and plan an opening walk-through with Vivian. Neither goes out without your word and hers.

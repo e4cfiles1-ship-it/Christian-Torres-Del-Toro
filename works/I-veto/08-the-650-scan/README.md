@@ -29,3 +29,4 @@ Kept as one working document, MIAMI_DADE_650_SCAN_AUDIT.
 ## Where the material lives
 
 - Memory: scope of the 650-check audit.
+- Drive STUDIO CURATOR folder: *CIVIC RESEARCH & POLITICAL STUDIES* (the 'mystery meat' denominator rule, Chapter 119 public-records portals). Method for the scan, not results. Names living officials; private.

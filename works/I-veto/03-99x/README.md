@@ -67,3 +67,8 @@ is produced under 99X.
 ## Where the material lives
 
 - Drive: *Interpersonal Perception and Social Stigma Lesson* (the 99X master board lesson; mostly AT&T record, private).
+- Drive STUDIO CURATOR folder (filed in `05_SECTION_V` by mistake): *99X & DOS PATIOS — Grant & Institutional Funding Proposal (2026–27)*. An $85,000 pilot: the 99X Miami Board (Magie's Landlord's Game on Medina's four sides; Houses and Schools, never Hotels; the Free Parking Car Show; the Vizcaya Field Operation with paid Kikimora Studio performers), Dos Patios, the E-9 to E+1 runway, a six-line budget, 24–30 youth.
+
+## Open
+
+- Before the grant proposal goes to a funder: it signs you 'Christian Torres'; leans on the de la Cruz name; says your Félix photos were 'accepted into the Foundation archive' (your account: published, credited, on the Foundation's site for about a year); claims a '$2M+' program 'ranked #2 USA Today 10Best'; and calls the Oolite cohort '11th- and 12th-grade' where other docs say seven 16-year-olds. Each needs your yes and its paper.

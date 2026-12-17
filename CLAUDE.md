@@ -47,6 +47,7 @@ You are the curator of this archive. Read this file, then `BODIES.md` (the index
 
 - **Google Drive** (chris2cheese@aol.com): documents, decks, the Dec 1 shoot (_P5A files). Inventory: `sources/drive_inventory.md`. What each document holds: `sources/drive_digest.md`.
 - **Dropbox** (Chris Torres): client and Memories.Today work, VanGogh, Felix Gonzalez Torres, cyanotype, HIDDEN WORK (MOTEL, CUBA, THE HUMAN BODY, high res, working). Inventory: `sources/dropbox_inventory.md`.
+- **Drive STUDIO CURATOR folder** (Dec 6) and **Topic Reports folder** (Dec 9): an AI's parallel curator in ten section folders, and two AI-written research reports. Inventory, where each file went, and your 55 Gemini notebooks by section: `sources/drive_studio_curator.md`. What each doc holds: `sources/drive_digest.md`, Batch 3. Where those docs say "locked" or "finalized", that is the AI's word, not his.
 - **Lightroom**: the main photo archive; album links are given per body in `BODIES.md` when he provides them.
 - Full-size image files do not go in this repo. Small previews and links only.
 
@@ -59,3 +60,4 @@ A sequence is a file in `sequences/`, one per attempt, never overwritten: `seque
 - Cruising Eden structure: the memory version (twelve verbs; twelve-archetype wheel; 13 Sacred Wound, 14 Memento Mori) versus the VMS 14-plate clock in `Visual Mythology System Analysis` versus the prose book in the `Cruising Eden` doc (The Palacio, Queer Time, The Ruins). Which is current?
 - "Queer Time" appears as a movement title in his own Cruising Eden doc. Keep, rename, or drop?
 - The other Christian: surname Hernandez in one doc, Torres in another; cause of death differs between docs. Confirm with Vivian before any public use.
+- The Drive STUDIO CURATOR docs set their own "locked" edits: Palacio as 8 plates (Room 06, Chair In, Bed, Ashtray, Chair Out, Keys, Cleaning Cart, Installation; no twelve words, broken glass cut), X² as a 12-unit wall, Cruising Eden's front and back matter, a Blue Book order. Adopt any of them, or keep them as one AI's proposal?

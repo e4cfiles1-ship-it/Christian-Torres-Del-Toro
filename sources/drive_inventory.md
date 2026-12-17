@@ -82,3 +82,13 @@ Account: chris2cheese@aol.com. Pulled 2026-12-06. Folders not yet opened are lis
 | 2023-11-14 | spreadsheet | Untitled spreadsheet | `1kzLHOCnrNyQdQSNYDSWXJ7BnurKOGRP7Ma76apB_dWI` |
 
 Plus 75 JPEGs at the top level, all added 2026-12-01 (Canon files _P5A0045 to _P5A0142, includes -HDR, -Pano, -Enhanced-NR and -2/-3 variants).
+
+## Folders made after this inventory
+
+| Made | Type | Title | Drive ID |
+|---|---|---|---|
+| 2026-12-09 | folder | Spatial Liturgy & Hebrew Chef — Topic Reports | `1PUx8j-E3gfwj6En_L6q3g_cZVRiEOMGh` |
+| 2026-12-06 | folder | CHRISTIAN TORRES — STUDIO CURATOR (2026) | `15AM_Pkpx5wpZ3HS8X_ZcbEWDtPbOlfK6` |
+
+Full contents of both, and where each file went: `drive_studio_curator.md`.
+

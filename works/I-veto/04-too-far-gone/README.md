@@ -48,6 +48,8 @@ beaten up, handed to program officers — or a typeset exhibition object.
 - Memory: format and scope decisions for the binder.
 - Upload (Dec 7): *Days to Harm — Master Forensic Binder (2026)*, v1.0, 25 pp.: the six counts, Correction X001, H.G. v. Carroll, the bed crisis, the runaway pipeline, Chapter 119 templates. Copy in `documents/`.
 - Uploads (Dec 7): Florida Statute 827.03 (abuse of children) and CS/CS/HB 669 (2025), Chapter 2025-174 — the Rating Floor. Copies in `documents/legal/`.
+- Drive STUDIO CURATOR folder `01_SECTION_I`: *Days to Harm — Master Forensic Binder (2026)* as a Google Doc (about 80% the same wording as the PDF here) and its companion *The Denominator Is the Policy — v3 Final Publication Draft* (the Rating Floor, ADAP 2026, vouchers with a disclosed $27.35M residual, GEO Group pay ratios, a steelman-and-rebuttal section).
+- Drive Topic Reports folder: *Spatial Liturgy* §1 (buffer zones, Julia Tuttle, the 2400 N Federal Hwy reporting site, domestic-violence shelters) extends the spatial-exclusion part of your *Research Plan*. AI-written; check each figure before use.
 
 ## Documents in this folder
 
