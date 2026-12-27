@@ -4,7 +4,7 @@ Read this first. Update it when you change anything. Christian has creative auth
 
 ## Version
 - Application: v2 (pictures, How I create, merged AI guide), December 27, 2026
-- Application commit: `54c9a96f58dd22b80c0741b8bb4c7ff72c66b084`
+- Application commit: `e84e8ce48acbc0d10f1bf4dd5a6c69adcea770d5`
 - Merged into `main` through pull request 8 at Christian's request, December 27, 2026 (`main` before this: `ea87802`).
 
 ## Completed
