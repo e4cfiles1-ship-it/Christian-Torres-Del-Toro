@@ -1,0 +1,842 @@
+[
+ {
+  "n": 0,
+  "property": "GO",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "Who gets thanked, and who gets to be the icon.",
+  "spins": [
+   {
+    "title": "The Thank-You",
+    "question": "When a piece of work succeeds, who deserves recognition, and why?"
+   },
+   {
+    "title": "The Thank-You",
+    "question": "What makes a team work well? How would you decide whether everyone has had a fair opportunity to contribute?"
+   },
+   {
+    "title": "What Is Mine to Make?",
+    "question": "What is something you would like to understand or make, and what would help you begin?"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "property": "Mediterranean Avenue",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "Each kid finds the reset that works for them. They photograph the calm: the spot, object or light that settles them.",
+  "spins": [
+   {
+    "title": "Emotional Regulation",
+    "question": "If a fictional student feels overwhelmed before making art, what choices might help them settle or refocus?"
+   },
+   {
+    "title": "Beauty Standards",
+    "question": "When an image presents someone as a before-and-after, what questions would you ask about who chose the change and what the image claims?"
+   },
+   {
+    "title": "My Practice, My Boundaries",
+    "question": "How could you design a creative working environment that gives you control and room to focus?"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "property": "Community Chest",
+  "side": "self",
+  "kind": "chest",
+  "inClass": "Everyone goes, together.",
+  "spins": [
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   },
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   },
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "property": "Baltic Avenue",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "A balanced plate, built together. Bodies in motion, and the meal as still life.",
+  "spins": [
+   {
+    "title": "West Avenue",
+    "question": "What can help a person have energy for a day of creating, and how could a photograph communicate that?"
+   },
+   {
+    "title": "Real Care: Skin",
+    "question": "How can you tell the difference between what a product photograph communicates and what its label can actually support?"
+   },
+   {
+    "title": "The Public Story of Care",
+    "question": "How can an artist depict a service or product without claiming more than the evidence shows?"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "property": "Income Tax",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "The budget pie: where a dollar goes. Every slice gets the three questions.",
+  "spins": [
+   {
+    "title": "The Audit",
+    "question": "If a program has one dollar to spend, how would you decide where it goes and who has a say?"
+   },
+   {
+    "title": "The Audit",
+    "question": "How could you trace a public budget decision to something people experience in their community?"
+   },
+   {
+    "title": "War Bonds",
+    "question": "How could a poster persuade people to fund something, and what should the viewer ask before accepting its message?"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "property": "Reading Railroad",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "How an icon is made, and repeated. An icon from their own block.",
+  "spins": [
+   {
+    "title": "The Icon",
+    "question": "What makes a person, object or image recognizable as an icon? How might the photographer shape that?"
+   },
+   {
+    "title": "The Empty Chair",
+    "question": "How could an empty chair and an occupied chair communicate different ideas without identifying the people involved?"
+   },
+   {
+    "title": "The Object That Testifies",
+    "question": "How could an object carry a story without pretending it tells the whole truth?"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "property": "Oriental Avenue",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "How the sun’s position changes a place. The same place at morning, noon and night.",
+  "spins": [
+   {
+    "title": "Reading Light",
+    "question": "How could you show that the same place feels different at different times without changing the place itself?"
+   },
+   {
+    "title": "The Character",
+    "question": "If a photograph becomes a fictional character in an AI-assisted image, which decisions should its creator control?"
+   },
+   {
+    "title": "Frame the Story",
+    "question": "How could you use different fields of view to tell an honest and useful story?"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "property": "Chance",
+  "side": "self",
+  "kind": "chance",
+  "inClass": "It lands, and the kid investigates. A landing is a question, not a fact.",
+  "spins": [
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   },
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   },
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "property": "Vermont Avenue",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "The indirect self-portrait: a storefront reflection, a surface that isn’t a mirror, the hidden self.",
+  "spins": [
+   {
+    "title": "Three Mountains",
+    "question": "How might someone make a self-portrait without showing their face? What could the viewer learn or not learn?"
+   },
+   {
+    "title": "The Biggest Mountain",
+    "question": "If you observe a person or situation you do not yet understand, what would you ask to learn more without assuming the answer?"
+   },
+   {
+    "title": "The First Call",
+    "question": "What could you ask an organization to learn how a funding decision affected its work without assuming the answer?"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "property": "Connecticut Avenue",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "Something that stands for someone they miss. It is never explained.",
+  "spins": [
+   {
+    "title": "The Object Portrait",
+    "question": "Can a photograph of an object stand for a person? Explain what it could communicate without identifying anyone."
+   },
+   {
+    "title": "Interview Practice",
+    "question": "How might a fictional candidate explain what they bring to a job and find out whether it is a good fit?"
+   },
+   {
+    "title": "Listen Back",
+    "question": "How would you make sure a person's words and supplied footage are represented accurately and on their terms?"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "property": "In Jail / Just Visiting",
+  "side": "self",
+  "kind": "lesson",
+  "inClass": "One broken thing on their block, who owns it, and the fix: a 311 request, or a letter to the person who decided.",
+  "spins": [
+   {
+    "title": "Visiting & Inside",
+    "question": "If a public streetlight is broken, how would you find out who can fix it and what evidence would you need?"
+   },
+   {
+    "title": "Visiting & Inside",
+    "question": "In a fictional tense encounter, what choices might help someone stay safe and how could they verify what their rights are?"
+   },
+   {
+    "title": "The Record, Not the Rumor",
+    "question": "What would count as reliable evidence for a claim about a public decision?"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "property": "St. Charles Place",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "A character from a book: body, voice, want. One group performs, the other shoots. Then they swap.",
+  "spins": [
+   {
+    "title": "Saint Cavalier",
+    "question": "How could you make a fictional character's intention visible in one photograph or performance?"
+   },
+   {
+    "title": "Two Directors",
+    "question": "How might two directors make the same fictional character mean different things?"
+   },
+   {
+    "title": "My Direction",
+    "question": "How could you direct a scene to communicate an idea while keeping control over how you or others appear?"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "property": "Electric Company",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "The lanes: portrait, event, product, documentary, fine art. Each kid picks the kind of photography they want to make for others.",
+  "spins": [
+   {
+    "title": "Your Lane",
+    "question": "Which kind of photography might you choose for a given purpose, and how would you know it was the right fit?"
+   },
+   {
+    "title": "Your Lane",
+    "question": "How can a second photographer contribute to a shoot while respecting the lead photographer's intended image?"
+   },
+   {
+    "title": "My Lane, My Client",
+    "question": "What would you need to know before accepting a creative job, and what choices should stay with you?"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "property": "States Avenue",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "Micro to macro. Find a shape up close, a crack, a texture, then hunt it around the building.",
+  "spins": [
+   {
+    "title": "Stated St.",
+    "question": "How could something very small and something very large relate visually? Describe or sketch an example."
+   },
+   {
+    "title": "From Detail to System",
+    "question": "How could a close-up and a wide view of the same place lead people to different interpretations?"
+   },
+   {
+    "title": "The Case in Three Scales",
+    "question": "How could you connect a state budget decision to a specific experience, and what evidence would be needed?"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "property": "Virginia Avenue",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "The Vaseline lens. The sandwich. Personification. One frame from each method.",
+  "spins": [
+   {
+    "title": "Variety Vault",
+    "question": "What could you make from an ordinary object using only the camera, light and simple materials? Describe as many possibilities as you wish."
+   },
+   {
+    "title": "The Transformation Lab",
+    "question": "How could ordinary materials support different visual meanings, and how would you show how each image was made?"
+   },
+   {
+    "title": "The Material Argument",
+    "question": "How could you transform materials to make a researched question visible without confusing art with evidence?"
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "property": "Pennsylvania Railroad",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "Rewrite one piece of a story. Then their own rewrite, read aloud if they want.",
+  "spins": [
+   {
+    "title": "The Pen",
+    "question": "If a character's story has an ending you disagree with, what could you change, and why?"
+   },
+   {
+    "title": "The Pen",
+    "question": "How can a group turn different ideas into one scene without losing the individual contributions?"
+   },
+   {
+    "title": "The Writers’ Room",
+    "question": "How could you explain your intended scene to an actor so the performance reflects your vision while allowing the actor to contribute?"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "property": "St. James Place",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "A world inside the empty frame, built from their own panoramas, self-portraits and objects.",
+  "spins": [
+   {
+    "title": "St. Frames",
+    "question": "How could photographs from separate places become one coherent imaginary world?"
+   },
+   {
+    "title": "Build a Shared World",
+    "question": "If a group builds an imaginary world, how can its rules make room for different people and ideas?"
+   },
+   {
+    "title": "The World the Film Can Build",
+    "question": "How could an invented image show a possible future while remaining honest about present conditions?"
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "property": "Community Chest",
+  "side": "imagination",
+  "kind": "chest",
+  "inClass": "Everyone goes, together.",
+  "spins": [
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   },
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   },
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "property": "Tennessee Avenue",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "Ten frames telling one story. They shoot a test three, lay them out and practice the order.",
+  "spins": [
+   {
+    "title": "One Series",
+    "question": "How would you arrange three photographs so they tell a story, rather than just showing three things?"
+   },
+   {
+    "title": "The Collective Photobook",
+    "question": "How can a group arrange different photographs into one story without taking away the individual makers' meaning?"
+   },
+   {
+    "title": "My Plate, My Chapter",
+    "question": "How could a series let an audience understand a question without distorting the stories within it?"
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "property": "New York Avenue",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "Collage that faces forward. The life they’re building.",
+  "spins": [
+   {
+    "title": "The Life Board",
+    "question": "Imagine a fictional person developing a future they choose. What might they want, and what is one step toward it?"
+   },
+   {
+    "title": "Conditions of Possibility",
+    "question": "What helps people turn an imagined future into something they can realistically pursue?"
+   },
+   {
+    "title": "A Public Future",
+    "question": "What would help you move from an imagined possibility to a realistic action, and who would need to be involved?"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "property": "Free Parking",
+  "side": "imagination",
+  "kind": "lesson",
+  "inClass": "Costume becomes living sculpture: a giant orchid, a candelabra.",
+  "spins": [
+   {
+    "title": "Living Sculpture",
+    "question": "How might the same human shape or costume become a sculpture or a character?"
+   },
+   {
+    "title": "Bodies in a Shared Space",
+    "question": "How can an object or costume change the way people use or understand a space?"
+   },
+   {
+    "title": "The Open Studio",
+    "question": "How could a work in a shared space invite someone to participate without requiring anything of them?"
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "property": "Kentucky Avenue",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "Two people who want different things, no script. Photograph the instant the wanting shows.",
+  "spins": [
+   {
+    "title": "The Body",
+    "question": "Looking at this staged image, what can you know, what might you infer, and what could you ask to understand the person's situation?"
+   },
+   {
+    "title": "What the Frame Leaves Out",
+    "question": "When you see someone react, what can you know and what would you need to ask before judging their situation?"
+   },
+   {
+    "title": "From Reaction to Question",
+    "question": "When you see a reaction during an interview, how can you check your interpretation without presuming what someone feels?"
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "property": "Chance",
+  "side": "relationships",
+  "kind": "chance",
+  "inClass": "It lands, and the kid investigates. A landing is a question, not a fact.",
+  "spins": [
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   },
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   },
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "property": "Indiana Avenue",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "Naming the tactics of control, out loud, and what healthy looks like. No one is required to share.",
+  "spins": [
+   {
+    "title": "Olympia, the Witness",
+    "question": "In a fictional situation where one person tries to control another's choices, what would you notice and what options might help?"
+   },
+   {
+    "title": "Two Accounts, One Event",
+    "question": "How might two observers disagree about one event, and what could help establish what happened?"
+   },
+   {
+    "title": "The Right to Tell or Withhold",
+    "question": "What options let a storyteller communicate what matters without giving up privacy or control?"
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "property": "Illinois Avenue",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "The persona: the face we wear.",
+  "spins": [
+   {
+    "title": "The Persona",
+    "question": "How could a fictional character's appearance affect the way different viewers interpret them?"
+   },
+   {
+    "title": "Four Ways to Appear",
+    "question": "How could one character communicate the same story while choosing different levels of visibility?"
+   },
+   {
+    "title": "My Avatar, My Credit",
+    "question": "How could a maker control how their identity appears while keeping their voice in the work?"
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "property": "B. & O. Railroad",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "A dream, filmed. It ends on an alarm.",
+  "spins": [
+   {
+    "title": "Sleeping Realm",
+    "question": "How could you show that a fictional scene is a dream without telling the viewer directly?"
+   },
+   {
+    "title": "From Dream to Treatment",
+    "question": "How can a filmmaker make a fictional dream feel different from waking reality without explaining it?"
+   },
+   {
+    "title": "The Scene Reimagined",
+    "question": "How could you make an imagined or reconstructed scene clear to a viewer without pretending it is documentary footage?"
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "property": "Atlantic Avenue",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "Each kid brings a master of their craft and reads the path backwards, from where they want to land.",
+  "spins": [
+   {
+    "title": "The Path, Read Backwards",
+    "question": "If a fictional artist wants a particular future, how could they work backward to identify the next step?"
+   },
+   {
+    "title": "The People Behind the Work",
+    "question": "What relationships and steps might allow an artist's idea to become a real project?"
+   },
+   {
+    "title": "The Next Branch",
+    "question": "Why might a specific person or institution want to participate, and what could we offer in return?"
+   }
+  ]
+ },
+ {
+  "n": 27,
+  "property": "Ventnor Avenue",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "Two circles: who they are, and who they want to become. The overlap is the mentor they need.",
+  "spins": [
+   {
+    "title": "The Venn",
+    "question": "How could someone choose a mentor whose experience fits what they want to learn?"
+   },
+   {
+    "title": "Partnership, Not Charity",
+    "question": "What would make a partnership genuinely useful to both sides rather than a one-way request?"
+   },
+   {
+    "title": "The Terms of Participation",
+    "question": "What should a person be able to decide before a creative work is used beyond the classroom?"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "property": "Water Works",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "Cyanotypes. We take a fish out of water and put it in another water.",
+  "spins": [
+   {
+    "title": "A Fish in Another Water",
+    "question": "How might two communities experience the same issue differently, and how could an artist make that difference visible?"
+   },
+   {
+    "title": "Cultural Fluency",
+    "question": "What could you do when you encounter an unfamiliar custom or a confusing situation and do not know the whole story?"
+   },
+   {
+    "title": "Prove Him Wrong",
+    "question": "What would you need to demonstrate that a public claim is wrong, and what might change your own mind?"
+   }
+  ]
+ },
+ {
+  "n": 29,
+  "property": "Marvin Gardens",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "Asking first. They give the flowers to someone they choose, with a portrait.",
+  "spins": [
+   {
+    "title": "The Bouquet",
+    "question": "Before taking or sharing someone's portrait, what would you need to decide together, and why?"
+   },
+   {
+    "title": "Return the Image",
+    "question": "How could a photographer return something useful to the person who helped create a portrait?"
+   },
+   {
+    "title": "Give the Work Back",
+    "question": "How can a creator return value to people whose time or contribution helped create a work?"
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "property": "Go to Jail",
+  "side": "relationships",
+  "kind": "lesson",
+  "inClass": "College is one path, not the only path. Each kid names one path no one had shown them.",
+  "spins": [
+   {
+    "title": "Trade Day",
+    "question": "Name work you might want to explore and explain how you would find out what the job actually involves."
+   },
+   {
+    "title": "The Crew on the Job",
+    "question": "How can a crew understand a client's need while protecting its own time and choices?"
+   },
+   {
+    "title": "The Work Behind the Door",
+    "question": "What questions would help you understand a workplace before proposing how to contribute?"
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "property": "Pacific Avenue",
+  "side": "voice",
+  "kind": "lesson",
+  "inClass": "How we present ourselves. The test is a skill, not a verdict.",
+  "spins": [
+   {
+    "title": "The Testing Day",
+    "question": "If an interviewer raised an unexpected concern, how could a fictional applicant respond?"
+   },
+   {
+    "title": "Evaluate the Evaluator",
+    "question": "What makes a test or rubric fair and useful, and what might it fail to measure?"
+   },
+   {
+    "title": "Audit the Evaluator",
+    "question": "How would you decide whether a program is working, and what evidence or perspectives might the measurement miss?"
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "property": "North Carolina Avenue",
+  "side": "voice",
+  "kind": "lesson",
+  "inClass": "Work out what an hour of you costs. The number, out loud, without flinching.",
+  "spins": [
+   {
+    "title": "Value Your Time",
+    "question": "If someone offers you a photography job, how would you decide whether the terms are worth your time?"
+   },
+   {
+    "title": "The Collective Quote",
+    "question": "If a team creates valuable work, how could it share credit and payment fairly?"
+   },
+   {
+    "title": "My Share of the Work",
+    "question": "How could you recognize the value of your work while keeping an agreement fair and understandable?"
+   }
+  ]
+ },
+ {
+  "n": 33,
+  "property": "Community Chest",
+  "side": "voice",
+  "kind": "chest",
+  "inClass": "Everyone goes, together.",
+  "spins": [
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   },
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   },
+   {
+    "title": "Everyone goes.",
+    "question": ""
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "property": "Pennsylvania Avenue",
+  "side": "voice",
+  "kind": "lesson",
+  "inClass": "Hook, verse, loop. Each song, once.",
+  "spins": [
+   {
+    "title": "Soundtrack Square",
+    "question": "How could a short text communicate a feeling or idea through rhythm, repetition or emphasis?"
+   },
+   {
+    "title": "Sound as Evidence",
+    "question": "How can sound alter what a viewer believes or feels about the same image?"
+   },
+   {
+    "title": "Sound of the Missing",
+    "question": "How could sound, silence or a different voice change the meaning and accessibility of your chapter?"
+   }
+  ]
+ },
+ {
+  "n": 35,
+  "property": "Short Line",
+  "side": "voice",
+  "kind": "lesson",
+  "inClass": "The song, scene by scene, as a storyboard.",
+  "spins": [
+   {
+    "title": "The Images",
+    "question": "How would you turn an abstract idea or sound into a sequence of images?"
+   },
+   {
+    "title": "Prototype the Interface",
+    "question": "What should an app make easier, and how would you tell whether it helps without taking unnecessary information?"
+   },
+   {
+    "title": "Design the Tool You Needed",
+    "question": "What tool could address a problem you have actually encountered, and how would you test whether it helps?"
+   }
+  ]
+ },
+ {
+  "n": 36,
+  "property": "Chance",
+  "side": "voice",
+  "kind": "chance",
+  "inClass": "It lands, and the kid investigates. A landing is a question, not a fact.",
+  "spins": [
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   },
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   },
+   {
+    "title": "Whoever drew it.",
+    "question": ""
+   }
+  ]
+ },
+ {
+  "n": 37,
+  "property": "Park Place",
+  "side": "voice",
+  "kind": "lesson",
+  "inClass": "Their song, cut to picture.",
+  "spins": [
+   {
+    "title": "The Music Video",
+    "question": "How could the same images feel different if their timing or relationship to sound changed?"
+   },
+   {
+    "title": "Collective Cut",
+    "question": "How might a crew's editing decisions alter one story while preserving each contributor's choices?"
+   },
+   {
+    "title": "My Cut of Making America",
+    "question": "How can your chapter make a public issue understandable while allowing the people involved to retain control of their stories?"
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "property": "Luxury Tax",
+  "side": "voice",
+  "kind": "lesson",
+  "inClass": "Two paths: hold the loaner until the program ends, or book gigs, fill the fund, and own your camera while the loaner passes on.",
+  "spins": [
+   {
+    "title": "The Camera Fund",
+    "question": "How would a fictional photographer decide between borrowing equipment and saving to own it?"
+   },
+   {
+    "title": "Follow the Value",
+    "question": "How could a camera program return value to each maker without hiding the costs or excluding anyone?"
+   },
+   {
+    "title": "Where the Value Goes",
+    "question": "How can a creative project make access free or affordable while making its costs and return to creators visible?"
+   }
+  ]
+ },
+ {
+  "n": 39,
+  "property": "Boardwalk",
+  "side": "voice",
+  "kind": "lesson",
+  "inClass": "Their own song, start to finish.",
+  "spins": [
+   {
+    "title": "The Song",
+    "question": "If you wanted to communicate an idea through sound, what choices could make it your own?"
+   },
+   {
+    "title": "We Are the Crew",
+    "question": "What shaped the work a group was able to make, and what would you like to investigate or create next?"
+   },
+   {
+    "title": "The Door, Not the End",
+    "question": "What can you do with what you have learned, and what would you change about the conditions that shaped your work?"
+   }
+  ]
+ }
+]
