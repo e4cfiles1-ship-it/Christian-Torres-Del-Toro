@@ -5,7 +5,7 @@ Read this first. Update it when you change anything. Christian has creative auth
 ## Version
 - Application: v2 (pictures, How I create, merged AI guide), December 27, 2026
 - Application commit: `54c9a96f58dd22b80c0741b8bb4c7ff72c66b084`
-- Branch: `prosperity-board`. Not merged into `main` (last `main` commit before this: `ea87802`).
+- Merged into `main` through pull request 8 at Christian's request, December 27, 2026 (`main` before this: `ea87802`).
 
 ## Completed
 - Application source, Supabase functions and migration: `prosperity-board/src/`, `prosperity-board/supabase/`
@@ -16,6 +16,8 @@ Read this first. Update it when you change anything. Christian has creative auth
 - Proposed opportunity and start-up cards: `prosperity-board/research/claude/opportunities-and-startup-stories.md`
 
 - Student artwork: 14 pieces in `prosperity-board/public/kids/`, captions in `src/data/works.json`. Christian confirmed on December 27, 2026 that all the kids agreed to the public repository. Names are covered in the images; keep them covered.
+
+- Education and biography on the site and in the guide: `prosperity-board/src/data/education.json`, verbatim from THE WORK (works 03, 16-19). Private facts are left out on purpose.
 
 ## Checked on this commit
 - TypeScript check and production build pass (large-chunk warning).

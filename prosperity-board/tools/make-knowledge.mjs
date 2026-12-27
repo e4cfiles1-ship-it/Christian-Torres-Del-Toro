@@ -7,6 +7,7 @@ const src = readFileSync(new URL("../src/scenarios.ts", import.meta.url), "utf8"
 const grab = (k) => [...src.matchAll(new RegExp(`^    ${k}: "(.*)",$`, "gm"))].map((m) => m[1]);
 const [ids, titles, stories, decided, limits] = ["id", "title", "story", "decided", "limits"].map(grab);
 const me = [...readFileSync(new URL("../src/Practice.tsx", import.meta.url), "utf8").matchAll(/^        <p>(.*)<\/p>$/gm)].map((m) => m[1]);
+for (const e of read("education")) me.push(`${e.title}: ${e.text.join(" ")}`);
 const text = `HOW CHRISTIAN CREATES (his own words, first person; quote or attribute to him, never speak as him)
 ${me.join("\n")}
 
