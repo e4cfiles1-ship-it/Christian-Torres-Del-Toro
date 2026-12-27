@@ -15,6 +15,8 @@ Read this first. Update it when you change anything. Christian has creative auth
 - Gemini report, unchanged, labelled unverified: `prosperity-board/research/gemini/florida-youth-ledger-UNVERIFIED.md`
 - Proposed opportunity and start-up cards: `prosperity-board/research/claude/opportunities-and-startup-stories.md`
 
+- Student artwork: 14 pieces in `prosperity-board/public/kids/`, captions in `src/data/works.json`. Christian confirmed on December 27, 2026 that all the kids agreed to the public repository. Names are covered in the images; keep them covered.
+
 ## Checked on this commit
 - TypeScript check and production build pass (large-chunk warning).
 - Page loads at 390px wide with no page errors, broken images or sideways scroll.
@@ -24,7 +26,6 @@ Read this first. Update it when you change anything. Christian has creative auth
 ## Not done, not tested
 - **Not deployed.** Lovable, the real AI model and the real database have never been run.
 - An earlier private Claude artifact predates the pictures and the guide merge.
-- **Student artwork is not in this repository.** 14 files (`public/kids/`) and their captions are held by Claude. `src/data/works.json` is empty, so the work section is hidden. Needs: confirmation that each student said yes to a public repository.
 - **The living book is not here.** The Dec 26 Integrated Master PDF and the Lovable Master Packet PDF have not been reviewed for student or personal information.
 - Opportunity and start-up cards are not on the board.
 
