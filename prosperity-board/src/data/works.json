@@ -1,0 +1,16 @@
+[
+ {"id":"cyan-tropical-oasis","title":"Cyan, a tropical oasis","text":"Youth-made cyanotype. A city imagined, mapped, and authored by the student.","square":28,"w":750,"h":545},
+ {"id":"letter-nfl","title":"Letter to a future NFL player","text":"He wants a foundation for school football programs struggling with equipment, including his own team, and one to help people without homes.","square":26,"w":1050,"h":1400},
+ {"id":"halo-photographer-appears","title":"The photographer appears","text":"From Halo, filmed by the kids. The camera holder’s shadow on the grass makes the point of view visible.","square":8,"w":800,"h":450},
+ {"id":"letter-flag-football","title":"Letter to my future self","text":"She imagines playing flag football, then training other people.","square":19,"w":997,"h":1400},
+ {"id":"light-drawing","title":"Drawing with light","text":"Photography, light, and a hand moving in the dark.","square":6,"w":418,"h":543},
+ {"id":"i-love-america","title":"I love America","text":"The assignment: personify America, or write to your future self.","square":4,"w":1400,"h":883},
+ {"id":"halo-from-below","title":"An image from below","text":"From Halo. Shoes and a blue print fill the frame. Ordinary details become the subject.","square":13,"w":800,"h":450},
+ {"id":"letter-nurse","title":"College in 2027","text":"A student sees two paths, nursing and cosmetology. Her writing sets the direction.","square":12,"w":1400,"h":1191},
+ {"id":"drawing-eye","title":"Drawing on torn backdrop","text":"The paper behind it was a family portrait backdrop, torn and used again. What the drawing means belongs to the student.","square":9,"w":1400,"h":1000},
+ {"id":"letter-millionaire","title":"Letter to a future millionaire","text":"A student writes to the self who becomes a nurse and an entrepreneur.","square":38,"w":1400,"h":1037},
+ {"id":"halo-recording-room","title":"The recording room","text":"From Halo. The camera finds a keyboard in the studio where the kids practiced singing.","square":34,"w":800,"h":450},
+ {"id":"halo-exploring-place","title":"Exploring place","text":"From Halo. A figure walks a path under the trees.","square":20,"w":800,"h":450},
+ {"id":"installation","title":"Installation in progress","text":"Light, clipped artworks and rolls of torn backdrop. This is how the pieces were put together and photographed.","square":16,"w":750,"h":1000},
+ {"id":"halo-flags","title":"Closing symbols","text":"From Halo. Flags and sky, the last image of the film.","square":37,"w":800,"h":450}
+]

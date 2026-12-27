@@ -1,0 +1,8 @@
+.practice { padding: 40px 0; display: grid; gap: 22px; }
+.practice .words { padding: 0 16px; max-width: 68ch; display: grid; gap: 14px; }
+.practice .cycle { display: flex; flex-wrap: wrap; gap: 8px; list-style-position: inside; }
+.practice .cycle li { border: 1px solid var(--ink); border-radius: 4px; padding: 4px 10px; }
+.practice .series { display: grid; gap: 10px; }
+.practice .wall { columns: 2 260px; column-gap: 6px; padding: 0 6px; }
+.practice .wall a { display: block; margin-bottom: 6px; break-inside: avoid; }
+.practice .wall img { width: 100%; }
