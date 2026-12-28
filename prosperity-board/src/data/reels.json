@@ -1,0 +1,71 @@
+{
+ "reels": [
+  {
+   "name": "The policy or moment",
+   "items": [
+    "Public arts funding",
+    "Schooling access",
+    "Family support services",
+    "Transit",
+    "Housing",
+    "Public-space access",
+    "Labor and time",
+    "Environment",
+    "Archives and memory",
+    "Who gets published"
+   ]
+  },
+  {
+   "name": "The people it hit",
+   "items": [
+    "Students",
+    "Working artists",
+    "Educators",
+    "Caregivers",
+    "Community organizations",
+    "Workers",
+    "Residents",
+    "People using public services",
+    "Audiences",
+    "People with disabilities"
+   ]
+  },
+  {
+   "name": "The new policy or idea",
+   "items": [
+    "Public investment",
+    "Austerity",
+    "Universal access",
+    "Participatory budgeting",
+    "Worker protections",
+    "Accessibility",
+    "Environmental stewardship",
+    "Cultural preservation",
+    "Technological change",
+    "Privacy and shared ownership"
+   ]
+  },
+  {
+   "name": "The cost",
+   "items": [
+    "Time",
+    "Transport",
+    "Income",
+    "Access",
+    "Housing and space",
+    "Equipment",
+    "Missed programs",
+    "Unpaid labor",
+    "Cultural loss",
+    "Health"
+   ]
+  }
+ ],
+ "audit": [
+  "Who benefited?",
+  "Who lost money, time, housing or rights?",
+  "Who signed it?",
+  "What was the official reason?",
+  "What would real accountability look like?"
+ ]
+}

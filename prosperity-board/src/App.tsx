@@ -3,7 +3,8 @@ import squares from "./data/squares.json";
 import { works } from "./works";
 import Court, { SIDE_COLOR } from "./Court";
 import Practice from "./Practice";
-import Guide, { GUIDE_READY, type Action } from "./Guide";
+import Reels from "./Reels";
+import Guide, { useGuide, type Action } from "./Guide";
 import { NUMBERS, PLAYERS, SCENARIOS, money, type Values } from "./scenarios";
 
 const SIDES = { self: "Self", imagination: "Imagination", relationships: "Relationships", voice: "Voice & Professionalism" } as const;
@@ -26,6 +27,8 @@ export default function App() {
   const [spin, setSpin] = useState(0);
   const [flat, setFlat] = useState(false);
   const [dice, setDice] = useState<number[] | null>(null);
+  const [level, setLevel] = useState("");
+  const guide = useGuide();
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const strip = useRef<HTMLDivElement>(null);
 
@@ -46,15 +49,25 @@ export default function App() {
     else if (a.work && works.some((w) => w.id === a.work)) showWork(a.work);
   }, [pick, openSquare, showWork]);
 
+  // Passing GO moves the whole board up one spin. Spin Four is the last one.
+  function move(steps: number) {
+    const to = sq + steps;
+    setSq((to + 40) % 40);
+    if (to >= 40 && spin < 3) { setSpin(spin + 1); setLevel(`You made it around. ${SPINS[spin + 1][0]}: ${SPINS[spin + 1][1]}.`); }
+    else if (to >= 40) setLevel("You made it around again. The board is yours now.");
+    else if (to < 0 && spin > 0) { setSpin(spin - 1); setLevel(`Back to ${SPINS[spin - 1][0]}.`); }
+    else setLevel("");
+  }
   function roll() {
     const d = [1, 2].map(() => 1 + Math.floor(Math.random() * 6));
     setDice(d);
-    setSq((n) => (n + d[0] + d[1]) % 40);
+    move(d[0] + d[1]);
   }
 
   const cur = squares[sq];
   const color = SIDE_COLOR[cur.side];
   const key = `${sq}-${spin}`;
+  const card = cur.spins[Math.min(spin, 2)] as { title: string; question: string; note?: string };
   const hung = works.filter((w) => w.square === sq);
 
   return (
@@ -123,29 +136,30 @@ export default function App() {
         <section id="board" className="board">
           <div className="board-map" role="group" aria-label="The 40 squares">
             {squares.map((x) => (
-              <button key={x.n} style={{ ...grid(x.n), ["--c" as string]: SIDE_COLOR[x.side] }} aria-pressed={x.n === sq} aria-label={`${x.property}: ${x.spins[0].title}`} onClick={() => setSq(x.n)}>{x.n}</button>
+              <button key={x.n} style={{ ...grid(x.n), ["--c" as string]: SIDE_COLOR[x.side] }} aria-pressed={x.n === sq} aria-label={`${x.property}: ${spin < 3 ? x.spins[spin].title : "Theirs"}`} onClick={() => setSq(x.n)}>{x.n}</button>
             ))}
             <div className="middle">
+              <span className="level">{SPINS[spin][0]}<small>{SPINS[spin][1]}</small></span>
               <p>What did this cost?<br />To whom?<br />Who decided?</p>
               <button onClick={roll}>Roll</button>
-              <small aria-live="polite">{dice ? `${dice[0]} and ${dice[1]}` : "One roll a turn"}</small>
+              <small aria-live="polite">{level || (dice ? `${dice[0]} and ${dice[1]}` : "Pass GO to reach the next spin")}</small>
             </div>
           </div>
           <article id="square" className="card">
             <h2 style={{ background: color }}>{cur.property}</h2>
             <p className="side">{SIDES[cur.side as keyof typeof SIDES]}, square {cur.n}</p>
             <div className="tabs" role="tablist" aria-label="Spins">
-              {SPINS.map(([a, b], i) => <button key={a} role="tab" aria-selected={i === spin} onClick={() => setSpin(i)}>{a}<small>{b}</small></button>)}
+              {SPINS.map(([a, b], i) => <button key={a} role="tab" aria-selected={i === spin} onClick={() => { setSpin(i); setLevel(""); }}>{a}<small>{b}</small></button>)}
             </div>
             {spin === 3 ? (
               <><h3>This one is theirs.</h3><p>Spin Four is blank on purpose. The kids make the rules, choose the cause and author the square.</p></>
             ) : (
               <>
-                <h3>{cur.spins[spin].title}</h3>
-                {spin === 0 && <p>{cur.inClass}</p>}
-                {spin > 0 && cur.kind !== "lesson" && <p>{cur.inClass}</p>}
-                {cur.spins[spin].question && (
-                  <label className="answer"><span>{cur.spins[spin].question}</span>
+                <h3>{card.title}</h3>
+                {card.note ? <><p className="who">{cur.inClass}</p><p>{card.note}</p></> : spin === 0 && <p>{cur.inClass}</p>}
+                {cur.kind === "chance" && spin > 0 && <Reels key={key} />}
+                {card.question && (
+                  <label className="answer"><span>{card.question}</span>
                     <textarea id="square-answer" rows={3} maxLength={1500} value={answers[key] ?? ""} placeholder="Answer it yourself" onChange={(e) => setAnswers({ ...answers, [key]: e.target.value })} />
                     <small>Only you see this. It’s gone when you close the page.</small>
                   </label>
@@ -153,7 +167,7 @@ export default function App() {
               </>
             )}
             {hung.map((w) => <button key={w.id} className="hung" onClick={() => showWork(w.id)}><img src={`${base}kids/${w.id}.jpg`} alt="" width={w.w} height={w.h} loading="lazy" /><span>{w.title}</span></button>)}
-            <div className="row"><button onClick={() => setSq((sq + 39) % 40)}>Previous</button><button onClick={() => setSq((sq + 1) % 40)}>Next square</button></div>
+            <div className="row"><button onClick={() => move(-1)} disabled={sq === 0 && spin === 0}>Previous</button><button onClick={() => move(1)}>{sq === 39 && spin < 3 ? `Pass GO to ${SPINS[spin + 1][0]}` : "Next square"}</button></div>
           </article>
         </section>
 
@@ -192,7 +206,7 @@ export default function App() {
       </main>
       <Practice />
       <footer><p>99X / Miami Phototheology. Christian Torres del Toro.</p><p>99X is 99 Arts. The X is us taking back what they took from us.</p></footer>
-      {GUIDE_READY && <Guide onAction={act} />}
+      {guide && <Guide guide={guide} onAction={act} />}
     </>
   );
 }

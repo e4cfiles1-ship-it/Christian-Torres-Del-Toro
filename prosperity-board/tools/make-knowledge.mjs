@@ -13,7 +13,7 @@ ${me.join("\n")}
 
 THE BOARD
 A season played on a real Monopoly board, in board order, two class days a week, one in person and one online. No money, no payment, no penalty. Real pay comes only from real shoots. Every square asks: What did this cost? To whom? Who decided?
-Four sides: Self, Imagination, Relationships, Voice & Professionalism. Spin One is together, Spin Two is teams, Spin Three is each kid alone, Spin Four is written by the kids.
+Four sides: Self, Imagination, Relationships, Voice & Professionalism. Spin One is together, Spin Two is teams, Spin Three is each kid alone, Spin Four is written by the kids. On this page, passing GO moves you up to the next spin. Chance in Spins Two and Three is four reels: a policy or moment, the people it hit, the new policy or idea, and the cost.
 99X is Christian's nonprofit for foster youth and children of incarcerated parents. 99X is 99 Arts.
 Cameras: he lends his own gear. A kid either holds the loaner until the program ends, or books shoots and builds a camera fund to $250, then gets a camera to keep, and the loaner goes to the next kid.
 Kids never have to photograph their home or family. Each kid chooses how to appear: a black figure with a changed voice, an AI render, a stand-in they create, or themselves.
@@ -27,7 +27,7 @@ NUMBERS
 ${Object.values(numbers).map((n) => `${n.label}: ${n.value} ${n.unit}. ${n.year}. Source: ${n.source}`).join("\n")}
 
 SQUARES
-${squares.map((s) => `${s.n} ${s.property}: ${s.spins.map((x) => x.title).join(" / ")}. ${s.inClass}`).join("\n")}
+${squares.map((s) => `${s.n} ${s.property}: ${s.spins.map((x) => x.title).join(" / ")}. ${s.inClass}${s.spins.some((x) => x.note) ? " " + s.spins.map((x) => x.note).join(" / ") : ""}`).join("\n")}
 
 KIDS' WORK (id: title. description)
 ${works.map((w) => `${w.id}: ${w.title}. ${w.text}`).join("\n")}`;
