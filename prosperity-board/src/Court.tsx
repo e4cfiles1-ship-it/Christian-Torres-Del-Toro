@@ -16,8 +16,9 @@ export function spot(n: number): [number, number] {
 }
 
 const COUNT = 40;
+const FACE_R = 340;
 
-function floorText() {
+function floorText(face?: HTMLImageElement) {
   const c = document.createElement("canvas");
   c.width = c.height = 1024;
   const g = c.getContext("2d")!;
@@ -26,13 +27,13 @@ function floorText() {
   g.strokeStyle = "rgba(244,240,230,.28)";
   g.lineWidth = 5;
   g.strokeRect(36, 36, 952, 952);
-  g.beginPath(); g.arc(512, 512, 176, 0, 7); g.stroke();
-  g.beginPath(); g.moveTo(36, 512); g.lineTo(336, 512); g.moveTo(688, 512); g.lineTo(988, 512); g.stroke();
-  g.fillStyle = "#f4f0e6";
-  g.textAlign = "center";
-  g.font = "600 66px Jost, sans-serif";
-  g.fillText("What did this cost?", 512, 838);
-  g.fillText("To whom? Who decided?", 512, 918);
+  // AI Chris holds center court. Tapping him opens the chat.
+  g.beginPath(); g.moveTo(36, 512); g.lineTo(988, 512); g.stroke();
+  g.save();
+  g.beginPath(); g.arc(512, 512, FACE_R, 0, 7); g.fillStyle = "#1b1e25"; g.fill(); g.clip();
+  if (face) g.drawImage(face, 512 - FACE_R, 512 - FACE_R, FACE_R * 2, FACE_R * 2);
+  g.restore();
+  g.beginPath(); g.arc(512, 512, FACE_R, 0, 7); g.stroke();
   const t = new THREE.CanvasTexture(c);
   t.colorSpace = THREE.SRGBColorSpace;
   t.anisotropy = 8;
@@ -74,7 +75,11 @@ export default function Court(props: Props) {
     const floor = new THREE.Mesh(new THREE.PlaneGeometry(9, 9), floorMat);
     floor.rotation.x = -Math.PI / 2;
     scene.add(floor);
-    document.fonts?.load("600 66px Jost").then(() => { floorMat.map?.dispose(); floorMat.map = floorText(); floorMat.needsUpdate = true; draw(); }).catch(() => {});
+    const face = new Image();
+    let faceIn = false;
+    const repaint = () => { floorMat.map?.dispose(); floorMat.map = floorText(faceIn ? face : undefined); floorMat.needsUpdate = true; draw(); };
+    face.onload = () => { faceIn = true; repaint(); };
+    face.src = `${import.meta.env.BASE_URL}chat/ai-chris.jpg`;
     const ground = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: "#101216", roughness: 1 }));
     ground.rotation.x = -Math.PI / 2;
     ground.position.y = -0.16;
@@ -237,7 +242,9 @@ export default function Court(props: Props) {
       const b = renderer.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, 1 - ((e.clientY - b.top) / b.height) * 2), cam);
       const hit = ray.intersectObjects(tiles, false)[0];
-      if (hit) live.current.onSquare(hit.object.userData.n);
+      if (hit) { live.current.onSquare(hit.object.userData.n); return; }
+      const f = ray.intersectObject(floor, false)[0];
+      if (f && Math.hypot(f.point.x, f.point.z) < (FACE_R / 1024) * 9) dispatchEvent(new Event("open-ai-chris"));
     };
     const cancel = () => { down = false; };
     const c = renderer.domElement;

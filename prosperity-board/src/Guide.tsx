@@ -77,6 +77,11 @@ export default function Guide({ guide, onAction }: { guide: GuideLink; onAction:
   const [review, setReview] = useState(false);
   const [sent, setSent] = useState(false);
   useEffect(() => { document.documentElement.classList.add("has-guide"); return () => document.documentElement.classList.remove("has-guide"); }, []);
+  useEffect(() => {
+    const show = () => { setOpen(true); box.current?.focus({ preventScroll: true }); };
+    addEventListener("open-ai-chris", show);
+    return () => removeEventListener("open-ai-chris", show);
+  }, []);
   const end = useRef<HTMLDivElement>(null);
   const box = useRef<HTMLTextAreaElement>(null);
 

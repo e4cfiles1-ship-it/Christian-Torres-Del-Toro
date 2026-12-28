@@ -65,8 +65,10 @@ details[open] summary::before { content: "–"; }
 .board-map { display: grid; grid-template: repeat(11, 1fr) / repeat(11, 1fr); gap: 2px; aspect-ratio: 1; width: 100%; max-width: 640px; margin: 0 auto; }
 .board-map > button { min-height: 0; padding: 0; border: 0; border-radius: 2px; background: #2a2d35; border-top: 5px solid var(--c); font-size: 13px; line-height: 1; color: #f4f0e6; }
 .board-map > button[aria-pressed="true"] { background: #f4f0e6; color: var(--ink); }
-.middle { grid-area: 2 / 2 / 11 / 11; display: grid; place-content: center; justify-items: center; gap: 14px; text-align: center; background: #20232a; }
-.middle p { font-size: clamp(21px, 6vw, 34px); line-height: 1.15; font-weight: 700; }
+.middle { grid-area: 2 / 2 / 11 / 11; display: grid; place-content: center; justify-items: center; gap: clamp(6px, 1.6vw, 14px); text-align: center; background: #20232a; }
+.middle button.chris { background: none; border: 0; padding: 0; color: #f4f0e6; font-size: 18px; display: grid; justify-items: center; gap: 6px; }
+.middle .chris img, .middle img.chris { width: clamp(104px, 32vw, 210px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; display: block; }
+.asks { text-align: center; font-size: 15px; color: #c9c7bf; margin: 12px 0 0; }
 .middle > button { background: #f4f0e6; color: var(--ink); min-width: 130px; font-size: 19px; }
 .middle small { color: #c9c7bf; }
 .level { font-weight: 700; font-size: 19px; line-height: 1.2; background: var(--red); color: #fff; border-radius: 4px; padding: 6px 14px; }

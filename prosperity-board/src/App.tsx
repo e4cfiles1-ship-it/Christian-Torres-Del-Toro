@@ -134,16 +134,19 @@ export default function App() {
         </section>
 
         <section id="board" className="board">
+          <div className="board-side">
           <div className="board-map" role="group" aria-label="The 40 squares">
             {squares.map((x) => (
               <button key={x.n} style={{ ...grid(x.n), ["--c" as string]: SIDE_COLOR[x.side] }} aria-pressed={x.n === sq} aria-label={`${x.property}: ${spin < 3 ? x.spins[spin].title : "Theirs"}`} onClick={() => setSq(x.n)}>{x.n}</button>
             ))}
             <div className="middle">
               <span className="level">{SPINS[spin][0]}<small>{SPINS[spin][1]}</small></span>
-              <p>What did this cost?<br />To whom?<br />Who decided?</p>
+              {guide ? <button className="chris" onClick={() => dispatchEvent(new Event("open-ai-chris"))}><img src={`${base}chat/ai-chris.jpg`} alt="" /><span>Ask AI Chris</span></button> : <img className="chris" src={`${base}chat/ai-chris.jpg`} alt="Christian" />}
               <button onClick={roll}>Roll</button>
               <small aria-live="polite">{level || (dice ? `${dice[0]} and ${dice[1]}` : "Pass GO to reach the next spin")}</small>
             </div>
+          </div>
+          <p className="asks">What did this cost? To whom? Who decided?</p>
           </div>
           <article id="square" className="card">
             <h2 style={{ background: color }}>{cur.property}</h2>
