@@ -7,7 +7,7 @@ const KEY = (import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ?? import.meta.env.VI
 
 type Reply = { reply: string; mode?: Mode; action: Action; draft?: Draft; review?: boolean };
 type Sample = { json: (input: { role: "user" | "assistant"; content: string }[], o: { cache: false }) => Promise<unknown> };
-type Ask = (mode: Mode, log: Msg[], draft: Draft) => Promise<Reply>;
+type Ask = (mode: Mode, log: Msg[], draft: Draft, looking: string) => Promise<Reply>;
 export interface GuideLink { ask: Ask; canSave: boolean }
 
 const FACE = `${import.meta.env.BASE_URL}chat/ai-chris.jpg`;
@@ -15,12 +15,12 @@ const NOTHING: Action = { square: null, work: null, scenario: null, share: null 
 const FORMAT = `Reply with only one JSON object: {"reply": string, "action": {"square": 0-39 or null, "work": a work id or null, "scenario": a scenario id or null, "share": true, false or null}}. "reply" is what the visitor reads: plain text, no Markdown. A first name is fine; do not ask for contact details. If they want to help, answer their questions and tell them to write to chris2cheese@aol.com.`;
 
 /** Asks Claude from inside a published Claude page, on the visitor's own account. */
-const viaClaude = (sample: Sample): Ask => async (_mode, log) => {
+const viaClaude = (sample: Sample): Ask => async (_mode, log, _draft, looking) => {
   const turns = log.slice(1).slice(-20).map((m) => ({ role: m.role, content: m.text.slice(0, 2000) }));
   while (turns.length && turns[0].role === "assistant") turns.shift();
   let out: { reply?: unknown; action?: Partial<Action> };
   try {
-    out = (await sample.json([{ role: "user", content: `${RULES}\n\n${FORMAT}\n\nThe visitor's conversation starts now.` }, ...turns], { cache: false })) as typeof out;
+    out = (await sample.json([{ role: "user", content: `${RULES}\n\n${FORMAT}\n\nTHE SQUARE OPEN ON THE VISITOR'S SCREEN (use it only if they ask about it)\n${looking}\n\nThe visitor's conversation starts now.` }, ...turns], { cache: false })) as typeof out;
   } catch (e) {
     const code = (e as { code?: string }).code;
     throw new Error(code === "rate_limited" ? "busy" : ["not_granted", "sampling_disabled", "not_declared", "capability_disabled", "capability_removed"].includes(code ?? "") ? "offline" : "failed");
@@ -66,7 +66,7 @@ async function call(fn: string, body: unknown) {
   return r.json();
 }
 
-export default function Guide({ guide, onAction }: { guide: GuideLink; onAction: (a: Action) => void }) {
+export default function Guide({ guide, onAction, looking }: { guide: GuideLink; onAction: (a: Action) => void; looking: string }) {
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<Mode>("guide");
   const [msgs, setMsgs] = useState<Msg[]>([{ role: "assistant", text: OPENING }]);
@@ -93,7 +93,7 @@ export default function Guide({ guide, onAction }: { guide: GuideLink; onAction:
     const log: Msg[] = [...msgs, { role: "user", text: t }];
     setMsgs(log); setText(""); setNote(""); setBusy(true); setOpen(true);
     try {
-      const r = await guide.ask(mode, log.length > 60 ? [...log.slice(0, 16), ...log.slice(-44)] : log, draft);
+      const r = await guide.ask(mode, log.length > 60 ? [...log.slice(0, 16), ...log.slice(-44)] : log, draft, looking);
       setMsgs([...log, { role: "assistant", text: r.reply }]);
       if (r.mode === "guide" || r.mode === "involve") setMode(r.mode);
       if (r.draft) setDraft((d) => ({ ...d, ...r.draft }));

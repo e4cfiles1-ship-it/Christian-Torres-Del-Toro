@@ -4,6 +4,7 @@ import { works } from "./works";
 import Court, { SIDE_COLOR } from "./Court";
 import Practice from "./Practice";
 import Reels from "./Reels";
+import Plan, { planText } from "./Plan";
 import Guide, { useGuide, type Action } from "./Guide";
 import { NUMBERS, PLAYERS, SCENARIOS, money, type Values } from "./scenarios";
 
@@ -160,7 +161,9 @@ export default function App() {
               <>
                 <h3>{card.title}</h3>
                 {card.note ? <><p className="who">{cur.inClass}</p><p>{card.note}</p></> : spin === 0 && <p>{cur.inClass}</p>}
+                {sq === 0 && spin === 1 && <details><summary>First, the two-week break: video and sound</summary><Plan id="break" /></details>}
                 {cur.kind === "chance" && spin > 0 && <Reels key={key} />}
+                <Plan id={key} />
                 {card.question && (
                   <label className="answer"><span>{card.question}</span>
                     <textarea id="square-answer" rows={3} maxLength={1500} value={answers[key] ?? ""} placeholder="Answer it yourself" onChange={(e) => setAnswers({ ...answers, [key]: e.target.value })} />
@@ -170,7 +173,7 @@ export default function App() {
               </>
             )}
             {hung.map((w) => <button key={w.id} className="hung" onClick={() => showWork(w.id)}><img src={`${base}kids/${w.id}.jpg`} alt="" width={w.w} height={w.h} loading="lazy" /><span>{w.title}</span></button>)}
-            <div className="row"><button onClick={() => move(-1)} disabled={sq === 0 && spin === 0}>Previous</button><button onClick={() => move(1)}>{sq === 39 && spin < 3 ? `Pass GO to ${SPINS[spin + 1][0]}` : "Next square"}</button></div>
+            <div className="row"><button onClick={() => { move(-1); go("square"); }} disabled={sq === 0 && spin === 0}>Previous</button><button onClick={() => { move(1); go("square"); }}>{sq === 39 && spin < 3 ? `Pass GO to ${SPINS[spin + 1][0]}` : "Next square"}</button></div>
           </article>
         </section>
 
@@ -209,7 +212,7 @@ export default function App() {
       </main>
       <Practice />
       <footer><p>99X / Miami Phototheology. Christian Torres del Toro.</p><p>99X is 99 Arts. The X is us taking back what they took from us.</p></footer>
-      {guide && <Guide guide={guide} onAction={act} />}
+      {guide && <Guide guide={guide} onAction={act} looking={spin < 3 ? `Square ${sq}, ${cur.property}, ${SPINS[spin][0]}: ${card.title}\n${planText(key)}` : `Square ${sq}, ${cur.property}, Spin Four, which belongs to the kids`} />}
     </>
   );
 }

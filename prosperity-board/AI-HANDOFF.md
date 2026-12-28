@@ -24,6 +24,12 @@ Your next jobs:
 - The chat answers inside the Claude page through the visitor's own Claude account. Elsewhere it uses the Supabase function. Both read the same rules file.
 - Going around the board was tested through all four spins on phone and desktop. The chat was tested with a stand-in reply, then by Christian with real ones.
 
+## New in v4 (December 27, 2026)
+- Every square now shows the whole class day: the clock, the rules, the night work and the prep. Data: `src/data/lessons.json`, keyed `square-spin` (0 to 2), plus `break` for the two weeks between Spins One and Two. Shown by `src/Plan.tsx`.
+- The 102 lesson pages come from the packet (pp. 132 to 395), light edits only. Names of guests, partners and places, game surprises, page references and working notes to the instructor are left off.
+- **The 18 card pages (2, 7, 17, 22, 33, 36) are Claude's drafts.** The ideas and rules are Christian's; the minute-by-minute steps are not in the packet and need his approval.
+- AI Chris holds center court. Tapping him opens the chat, and he can read the square that is open.
+
 ## Decisions waiting on Christian
 - The packet (p. 271) proposes a different Community Chest order from the one he locked in conversation. The board uses the one he locked: uniform, cleanup and sign, musicians; bus tour, car show, tie-dye; then dogs, senior center, and The Return, which is still a proposal.
 - Six Spin One Chance cards share three spaces, two each, in his set order.
