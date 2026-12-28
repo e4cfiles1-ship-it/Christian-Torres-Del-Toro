@@ -19,6 +19,7 @@ Your next jobs:
 - Chance (7, 22, 36) and Community Chest (2, 17, 33) have a title, a note and a question for Spins One to Three. Spin Four stays blank: it belongs to the students.
 - Passing GO, by rolling or with the Next button, moves the board to the next spin. Going back past GO moves it down one.
 - Chance in Spins Two and Three pulls the four reels once per landing. No rerolls. Entries come from the packet, p. 272.
+- The chat is named **AI Chris**. Its picture, `public/chat/ai-chris.jpg`, is the star-eye portrait Christian supplied on December 27, 2026, cropped to the face. Keep the line that says it is an AI and not him.
 - The chat answers inside the Claude page through the visitor's own Claude account. Elsewhere it uses the Supabase function. Both read the same rules file.
 - Going around the board was tested through all four spins on phone and desktop. The chat was tested with a stand-in reply only.
 

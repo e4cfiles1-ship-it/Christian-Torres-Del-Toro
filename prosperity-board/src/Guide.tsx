@@ -10,6 +10,7 @@ type Sample = { json: (input: { role: "user" | "assistant"; content: string }[],
 type Ask = (mode: Mode, log: Msg[], draft: Draft) => Promise<Reply>;
 export interface GuideLink { ask: Ask; canSave: boolean }
 
+const FACE = `${import.meta.env.BASE_URL}chat/ai-chris.jpg`;
 const NOTHING: Action = { square: null, work: null, scenario: null, share: null };
 const FORMAT = `Reply with only one JSON object: {"reply": string, "action": {"square": 0-39 or null, "work": a work id or null, "scenario": a scenario id or null, "share": true, false or null}}. "reply" is what the visitor reads: plain text, no Markdown. A first name is fine; do not ask for contact details. If they want to help, answer their questions and tell them to write to chris2cheese@aol.com.`;
 
@@ -118,16 +119,17 @@ export default function Guide({ guide, onAction }: { guide: GuideLink; onAction:
   }
 
   return (
-    <aside className={open ? "guide open" : "guide"} aria-label="AI guide">
+    <aside className={open ? "guide open" : "guide"} aria-label="AI Chris">
       {open && (
         <div className="guide-log">
           <div className="guide-top">
-            <p>You’re talking with an AI that Christian set up to sound like him. It isn’t him. {mode === "involve" ? "Skip anything you want. Your involvement form is submitted only when you approve it. Avoid sharing sensitive personal details in chat." : ""}</p>
+            <img src={FACE} alt="" width={56} height={56} />
+            <p><b>AI Chris</b> An AI Christian made to sound like him. It isn’t him. {mode === "involve" ? "Skip anything you want. Your involvement form is submitted only when you approve it. Avoid sharing sensitive personal details in chat." : ""}</p>
             <button className="plain" onClick={() => setOpen(false)}>Close</button>
           </div>
           <div aria-live="polite">
-            {msgs.map((m, i) => <p key={i} className={`msg ${m.role}`}>{m.text}</p>)}
-            {busy && <p className="msg assistant wait">One moment…</p>}
+            {msgs.map((m, i) => m.role === "user" ? <p key={i} className="msg user">{m.text}</p> : <div key={i} className="from-chris"><img src={FACE} alt="AI Chris" width={36} height={36} /><p className="msg assistant">{m.text}</p></div>)}
+            {busy && <p className="msg assistant wait">AI Chris is thinking…</p>}
           </div>
           {review && (
             <form className="review" onSubmit={(e) => { e.preventDefault(); save(); }}>
@@ -145,8 +147,9 @@ export default function Guide({ guide, onAction }: { guide: GuideLink; onAction:
           <div ref={end} />
         </div>
       )}
-      <form className="guide-bar" onSubmit={(e) => { e.preventDefault(); send(); }}>
-        <textarea id="guide-message" ref={box} rows={1} value={text} placeholder="Type a message" aria-label="Message the guide" onFocus={() => setOpen(true)} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }} />
+      <form className={open ? "guide-bar" : "guide-bar with-face"} onSubmit={(e) => { e.preventDefault(); send(); }}>
+        {!open && <button type="button" className="face" aria-label="Open AI Chris" onClick={() => { setOpen(true); box.current?.focus(); }}><img src={FACE} alt="" width={48} height={48} /></button>}
+        <textarea id="guide-message" ref={box} rows={1} value={text} placeholder="Ask AI Chris" aria-label="Message AI Chris" onFocus={() => setOpen(true)} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }} />
         {text.trim() || !guide.canSave ? <button disabled={busy || !text.trim()}>Send</button> : <button type="button" onClick={involve}>Get involved</button>}
       </form>
     </aside>
