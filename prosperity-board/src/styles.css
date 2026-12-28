@@ -1,4 +1,5 @@
-:root { --night: #15171c; --floor: #1b1e25; --paper: #f7f6f2; --ink: #17181b; --soft: #5a5c63; --rule: #d9d7cf; --red: #c9302a; --dock: 76px; color-scheme: light; }
+:root { --night: #15171c; --floor: #1b1e25; --paper: #f7f6f2; --ink: #17181b; --soft: #5a5c63; --rule: #d9d7cf; --red: #c9302a; --dock: 0px; color-scheme: light; }
+:root.has-guide { --dock: 76px; }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 12px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.5 Jost, "Avenir Next", system-ui, sans-serif; overflow-x: clip; padding-bottom: calc(var(--dock) + env(safe-area-inset-bottom)); }
@@ -68,6 +69,8 @@ details[open] summary::before { content: "–"; }
 .middle p { font-size: clamp(21px, 6vw, 34px); line-height: 1.15; font-weight: 700; }
 .middle > button { background: #f4f0e6; color: var(--ink); min-width: 130px; font-size: 19px; }
 .middle small { color: #c9c7bf; }
+.level { font-weight: 700; font-size: 19px; line-height: 1.2; background: var(--red); color: #fff; border-radius: 4px; padding: 6px 14px; }
+.level small { display: block; font-weight: 400; color: #fff; }
 .card { background: var(--paper); color: var(--ink); padding: 0 16px 20px; display: grid; gap: 14px; align-content: start; width: 100%; max-width: 640px; margin: 0 auto; scroll-margin-top: 12px; }
 .card h2 { color: #0f1013; margin: 0 -16px; padding: 22px 16px 18px; text-align: center; }
 .side { text-align: center; color: var(--soft); }
@@ -75,6 +78,12 @@ details[open] summary::before { content: "–"; }
 .answer { display: grid; gap: 8px; }
 .answer span { font-size: 20px; line-height: 1.3; font-weight: 600; text-wrap: pretty; }
 textarea { width: 100%; border: 1.5px solid var(--soft); border-radius: 4px; padding: 10px 12px; background: #fff; color: var(--ink); resize: vertical; font-size: 17px; }
+.reels { display: grid; gap: 12px; }
+.reels dl { grid-template-columns: 1fr 1fr; gap: 8px; }
+.reels dl > div { border: 1.5px solid var(--ink); border-radius: 4px; padding: 10px 12px; }
+.reels dt { margin: 0; font-weight: 400; font-size: 14px; color: var(--soft); }
+.reels dd { font-weight: 700; font-size: 20px; line-height: 1.2; }
+.reels ul { padding-left: 20px; }
 .hung { display: grid; grid-template-columns: 96px 1fr; gap: 14px; align-items: center; padding: 0; border: 0; text-align: left; }
 .hung img { width: 96px; height: 72px; object-fit: cover; }
 .hung span { text-decoration: underline; text-underline-offset: 3px; }

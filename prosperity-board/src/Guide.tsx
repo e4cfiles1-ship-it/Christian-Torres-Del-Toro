@@ -1,10 +1,49 @@
 import { useEffect, useRef, useState } from "react";
+import { SCENARIO_IDS, WORK_IDS } from "../supabase/functions/_shared/knowledge.ts";
+import { RULES } from "../supabase/functions/_shared/rules.ts";
 
 const URL_BASE = import.meta.env.VITE_SUPABASE_URL as string | undefined;
 const KEY = (import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ?? import.meta.env.VITE_SUPABASE_ANON_KEY) as string | undefined;
 
-/** The guide shows only once its backend is connected. */
-export const GUIDE_READY = Boolean(URL_BASE && KEY);
+type Reply = { reply: string; mode?: Mode; action: Action; draft?: Draft; review?: boolean };
+type Sample = { json: (input: { role: "user" | "assistant"; content: string }[], o: { cache: false }) => Promise<unknown> };
+type Ask = (mode: Mode, log: Msg[], draft: Draft) => Promise<Reply>;
+export interface GuideLink { ask: Ask; canSave: boolean }
+
+const NOTHING: Action = { square: null, work: null, scenario: null, share: null };
+const FORMAT = `Reply with only one JSON object: {"reply": string, "action": {"square": 0-39 or null, "work": a work id or null, "scenario": a scenario id or null, "share": true, false or null}}. "reply" is what the visitor reads: plain text, no Markdown. A first name is fine; do not ask for contact details. If they want to help, answer their questions and tell them to write to chris2cheese@aol.com.`;
+
+/** Asks Claude from inside a published Claude page, on the visitor's own account. */
+const viaClaude = (sample: Sample): Ask => async (_mode, log) => {
+  const turns = log.slice(1).slice(-20).map((m) => ({ role: m.role, content: m.text.slice(0, 2000) }));
+  while (turns.length && turns[0].role === "assistant") turns.shift();
+  let out: { reply?: unknown; action?: Partial<Action> };
+  try {
+    out = (await sample.json([{ role: "user", content: `${RULES}\n\n${FORMAT}\n\nThe visitor's conversation starts now.` }, ...turns], { cache: false })) as typeof out;
+  } catch (e) {
+    const code = (e as { code?: string }).code;
+    throw new Error(code === "rate_limited" ? "busy" : ["not_granted", "sampling_disabled", "not_declared", "capability_disabled", "capability_removed"].includes(code ?? "") ? "offline" : "failed");
+  }
+  if (typeof out?.reply !== "string" || !out.reply.trim()) throw new Error("failed");
+  const a = out.action ?? {};
+  const scenario = SCENARIO_IDS.includes(a.scenario ?? "") ? a.scenario! : null;
+  const square = !scenario && Number.isInteger(a.square) && a.square! >= 0 && a.square! < 40 ? a.square! : null;
+  const work = !scenario && square === null && WORK_IDS.includes(a.work ?? "") ? a.work! : null;
+  return { reply: out.reply.slice(0, 3000), action: { ...NOTHING, scenario, square, work, share: scenario && typeof a.share === "boolean" ? a.share : null } };
+};
+
+/** The guide shows only where something can answer: Supabase first, then a Claude page. */
+export function useGuide(): GuideLink | null {
+  const [link, setLink] = useState<GuideLink | null>(() => (URL_BASE && KEY ? { canSave: true, ask: (mode, messages, draft) => call("guide", { mode, messages, draft }) } : null));
+  useEffect(() => {
+    const claude = (window as { claude?: { use?: (n: string) => Promise<unknown> } }).claude;
+    if (link || !claude?.use) return;
+    let on = true;
+    claude.use("sample").then((s) => { if (on && s) setLink({ canSave: false, ask: viaClaude(s as Sample) }); }).catch(() => {});
+    return () => { on = false; };
+  }, [link]);
+  return link;
+}
 
 export interface Msg { role: "user" | "assistant"; text: string }
 export type Mode = "guide" | "involve";
@@ -26,7 +65,7 @@ async function call(fn: string, body: unknown) {
   return r.json();
 }
 
-export default function Guide({ onAction }: { onAction: (a: Action) => void }) {
+export default function Guide({ guide, onAction }: { guide: GuideLink; onAction: (a: Action) => void }) {
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<Mode>("guide");
   const [msgs, setMsgs] = useState<Msg[]>([{ role: "assistant", text: OPENING }]);
@@ -36,6 +75,7 @@ export default function Guide({ onAction }: { onAction: (a: Action) => void }) {
   const [draft, setDraft] = useState<Draft>({});
   const [review, setReview] = useState(false);
   const [sent, setSent] = useState(false);
+  useEffect(() => { document.documentElement.classList.add("has-guide"); return () => document.documentElement.classList.remove("has-guide"); }, []);
   const end = useRef<HTMLDivElement>(null);
   const box = useRef<HTMLTextAreaElement>(null);
 
@@ -47,7 +87,7 @@ export default function Guide({ onAction }: { onAction: (a: Action) => void }) {
     const log: Msg[] = [...msgs, { role: "user", text: t }];
     setMsgs(log); setText(""); setNote(""); setBusy(true); setOpen(true);
     try {
-      const r = await call("guide", { mode, messages: log.length > 60 ? [...log.slice(0, 16), ...log.slice(-44)] : log, draft });
+      const r = await guide.ask(mode, log.length > 60 ? [...log.slice(0, 16), ...log.slice(-44)] : log, draft);
       setMsgs([...log, { role: "assistant", text: r.reply }]);
       if (r.mode === "guide" || r.mode === "involve") setMode(r.mode);
       if (r.draft) setDraft((d) => ({ ...d, ...r.draft }));
@@ -56,7 +96,7 @@ export default function Guide({ onAction }: { onAction: (a: Action) => void }) {
     } catch (e) {
       const m = (e as Error).message;
       setMsgs(msgs); setText(t);
-      setNote(m === "offline" ? "The guide isn’t connected yet. Everything on the board still works." : m === "busy" ? "A lot of people are here right now. Try again in a minute." : "That didn’t go through. Your message is still here, so try again.");
+      setNote(m === "offline" ? "The chat isn’t available on this account. Everything on the board still works." : m === "busy" ? "A lot of people are here right now. Try again in a minute." : "That didn’t go through. Your message is still here, so try again.");
     } finally { setBusy(false); box.current?.focus(); }
   }
 
@@ -82,7 +122,7 @@ export default function Guide({ onAction }: { onAction: (a: Action) => void }) {
       {open && (
         <div className="guide-log">
           <div className="guide-top">
-            <p>You’re talking with an AI guide. {mode === "involve" ? "Skip anything you want. Your involvement form is submitted only when you approve it. Avoid sharing sensitive personal details in chat." : ""}</p>
+            <p>You’re talking with an AI that Christian set up to sound like him. It isn’t him. {mode === "involve" ? "Skip anything you want. Your involvement form is submitted only when you approve it. Avoid sharing sensitive personal details in chat." : ""}</p>
             <button className="plain" onClick={() => setOpen(false)}>Close</button>
           </div>
           <div aria-live="polite">
@@ -107,7 +147,7 @@ export default function Guide({ onAction }: { onAction: (a: Action) => void }) {
       )}
       <form className="guide-bar" onSubmit={(e) => { e.preventDefault(); send(); }}>
         <textarea id="guide-message" ref={box} rows={1} value={text} placeholder="Type a message" aria-label="Message the guide" onFocus={() => setOpen(true)} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }} />
-        {text.trim() ? <button disabled={busy}>Send</button> : <button type="button" onClick={involve}>Get involved</button>}
+        {text.trim() || !guide.canSave ? <button disabled={busy || !text.trim()}>Send</button> : <button type="button" onClick={involve}>Get involved</button>}
       </form>
     </aside>
   );

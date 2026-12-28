@@ -3,9 +3,29 @@
 Read this first. Update it when you change anything. Christian has creative authority and makes the final decisions.
 
 ## Version
-- Application: v2 (pictures, How I create, merged AI guide), December 27, 2026
-- Application commit: `e84e8ce48acbc0d10f1bf4dd5a6c69adcea770d5`
+- Application: v3 (all card spaces filled, spins level up, chat works), December 27, 2026
+- v3 is on branch `board-live`. v2 application commit: `e84e8ce48acbc0d10f1bf4dd5a6c69adcea770d5`
 - Merged into `main` through pull request 8 at Christian's request, December 27, 2026 (`main` before this: `ea87802`).
+
+## ChatGPT: start here
+Read, in order: this file, `src/data/squares.json`, `src/data/reels.json`, `supabase/functions/_shared/rules.ts`.
+What Christian asked for on December 27, 2026: every space filled, a chat that sounds like him, and the board levels up a spin each time you go around.
+Your next jobs:
+1. Read the 18 card texts on squares 2, 7, 17, 22, 33 and 36. The topics come from his decisions. **The sentences and questions are Claude's drafts.** Mark any that don't sound like him and propose his wording.
+2. Improve "HOW YOU SOUND" in `rules.ts`, using only words he has made public. It must still say it is an AI and not him.
+3. Put proposals in `contributions/chatgpt-YYYY-MM-DD/`. Don't edit the app directly unless he asks.
+
+## New in v3
+- Chance (7, 22, 36) and Community Chest (2, 17, 33) have a title, a note and a question for Spins One to Three. Spin Four stays blank: it belongs to the students.
+- Passing GO, by rolling or with the Next button, moves the board to the next spin. Going back past GO moves it down one.
+- Chance in Spins Two and Three pulls the four reels once per landing. No rerolls. Entries come from the packet, p. 272.
+- The chat answers inside the Claude page through the visitor's own Claude account. Elsewhere it uses the Supabase function. Both read the same rules file.
+- Going around the board was tested through all four spins on phone and desktop. The chat was tested with a stand-in reply only.
+
+## Decisions waiting on Christian
+- The packet (p. 271) proposes a different Community Chest order from the one he locked in conversation. The board uses the one he locked: uniform, cleanup and sign, musicians; bus tour, car show, tie-dye; then dogs, senior center, and The Return, which is still a proposal.
+- Six Spin One Chance cards share three spaces, two each, in his set order.
+- Partner names, the park's name and guests' names are left off the page because nothing is confirmed. Game surprises are left off too.
 
 ## Completed
 - Application source, Supabase functions and migration: `prosperity-board/src/`, `prosperity-board/supabase/`
@@ -27,7 +47,7 @@ Read this first. Update it when you change anything. Christian has creative auth
 
 ## Not done, not tested
 - **Not deployed.** Lovable, the real AI model and the real database have never been run.
-- An earlier private Claude artifact predates the pictures and the guide merge.
+- **Private preview:** https://claude.ai/artifact/GVWN8cE6RYZs92vMQScL4v (version 3). Christian decides when to share it.
 - **The living book is not here.** The Dec 26 Integrated Master PDF and the Lovable Master Packet PDF have not been reviewed for student or personal information.
 - Opportunity and start-up cards are not on the board.
 

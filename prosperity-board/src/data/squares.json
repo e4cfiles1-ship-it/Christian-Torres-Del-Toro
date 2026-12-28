@@ -49,16 +49,19 @@
   "inClass": "Everyone goes, together.",
   "spins": [
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Uniform",
+    "note": "Crew blacks for every shoot. We learn to iron, fold and keep the clothes and the gear ready.",
+    "question": "What does the way you show up tell a client before you say a word?"
    },
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Bus Tour",
+    "note": "A tour bus, in teams: one shoots, one talks to people, one keeps the list, one delivers.",
+    "question": "If your team had one hour and a bus full of strangers, how would you divide the work so everyone gets credit?"
    },
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Shelter Dogs",
+    "note": "First we watch the people who work there. Then we decide what the dogs need.",
+    "question": "What would you need to see for yourself before you ask anyone to help?"
    }
   ]
  },
@@ -151,19 +154,22 @@
   "property": "Chance",
   "side": "self",
   "kind": "chance",
-  "inClass": "It lands, and the kid investigates. A landing is a question, not a fact.",
+  "inClass": "Whoever drew it.",
   "spins": [
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "Repair Session, then the Park",
+    "note": "We fix something together. Then everyone comes to the park to be photographers, in pairs, and learns how to find a client.",
+    "question": "What is something you gave up on that could still be fixed?"
    },
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "Pull the Reels",
+    "note": "Your team gets four things. Look for what connects them. Proving there’s no connection counts as a full answer.",
+    "question": "What would your team look up first, and whose side of the story is missing?"
    },
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "Pull the Reels",
+    "note": "Same four reels, but it’s yours. Pick one small thing you can make or do about it.",
+    "question": "Who signed it, and what would you ask them?"
    }
   ]
  },
@@ -364,16 +370,19 @@
   "inClass": "Everyone goes, together.",
   "spins": [
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Cleanup and the Sign",
+    "note": "We clean one place together. Then we make a sign and see if it changes anything.",
+    "question": "What could a sign say that would make you stop, and how would you find out if it worked?"
    },
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Car Show",
+    "note": "In teams, with real cars and real owners. Everybody changes jobs once.",
+    "question": "How would you photograph something a person is proud of so they see why they love it?"
    },
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Senior Center",
+    "note": "We trade stories with people who have lived longer than us. Nobody has to be photographed.",
+    "question": "What would you ask someone who remembers your city before you were born?"
    }
   ]
  },
@@ -466,19 +475,22 @@
   "property": "Chance",
   "side": "relationships",
   "kind": "chance",
-  "inClass": "It lands, and the kid investigates. A landing is a question, not a fact.",
+  "inClass": "Whoever drew it.",
   "spins": [
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "The Airport Line, then Share the Road",
+    "note": "You’re late and the line is long. You have to find a way to ask. Then we make something for the people we share the road with.",
+    "question": "How do you ask a stranger for something without taking it from them?"
    },
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "Pull the Reels",
+    "note": "Your team gets four things. Compare what each of you sees before you decide what it means.",
+    "question": "Who benefited, and who lost money, time, housing or rights?"
    },
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "Pull the Reels",
+    "note": "It lands on you. A landing is a question, not a fact.",
+    "question": "Who isn’t in this story, and how would you find out what they think?"
    }
   ]
  },
@@ -700,16 +712,19 @@
   "inClass": "Everyone goes, together.",
   "spins": [
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Musicians",
+    "note": "Three or four musicians come to us. Every kid works with each one.",
+    "question": "What does another artist hear in your work that you don’t?"
    },
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "Tie-Dye Day",
+    "note": "We make shirts with people, not for them.",
+    "question": "What is the difference between making something for someone and making it with them?"
    },
    {
-    "title": "Everyone goes.",
-    "question": ""
+    "title": "The Return",
+    "note": "Each kid picks one useful thing to give back, or to leave for the next class.",
+    "question": "What did somebody hand you that you could hand to the next person?"
    }
   ]
  },
@@ -760,19 +775,22 @@
   "property": "Chance",
   "side": "voice",
   "kind": "chance",
-  "inClass": "It lands, and the kid investigates. A landing is a question, not a fact.",
+  "inClass": "Whoever drew it.",
   "spins": [
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "The Pen Pal, then the Interview",
+    "note": "Letters that go through the program, with me copied. Then a job interview.",
+    "question": "What would you want someone who has never met you to know first?"
    },
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "Pull the Reels",
+    "note": "Your team investigates and reports back. No rerolls.",
+    "question": "What was the official reason, and does it match what happened?"
    },
    {
-    "title": "Whoever drew it.",
-    "question": ""
+    "title": "Pull the Reels",
+    "note": "Investigate it, then make the piece that says what you found.",
+    "question": "What would real accountability look like here?"
    }
   ]
  },
