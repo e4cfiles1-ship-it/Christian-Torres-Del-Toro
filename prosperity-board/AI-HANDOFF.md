@@ -12,15 +12,15 @@ Read, in order: this file, `src/data/squares.json`, `src/data/reels.json`, `supa
 What Christian asked for on December 27, 2026: every space filled, a chat that sounds like him, and the board levels up a spin each time you go around.
 Your next jobs:
 1. Read the 18 card texts on squares 2, 7, 17, 22, 33 and 36. The topics come from his decisions. **The sentences and questions are Claude's drafts.** Mark any that don't sound like him and propose his wording.
-2. Improve "HOW YOU SOUND" in `rules.ts`, using only words he has made public. It must still say it is an AI and not him.
+2. Improve "HOW YOU SOUND" in `rules.ts`, using only words he has made public. It speaks as him in first person. Keep "THE ONE LINE THAT DOESN'T MOVE".
 3. Put proposals in `contributions/chatgpt-YYYY-MM-DD/`. Don't edit the app directly unless he asks.
 
 ## New in v3
 - Chance (7, 22, 36) and Community Chest (2, 17, 33) have a title, a note and a question for Spins One to Three. Spin Four stays blank: it belongs to the students.
 - Passing GO, by rolling or with the Next button, moves the board to the next spin. Going back past GO moves it down one.
 - Chance in Spins Two and Three pulls the four reels once per landing. No rerolls. Entries come from the packet, p. 272.
-- The chat is named **AI Chris**. Its picture, `public/chat/ai-chris.jpg`, is the star-eye portrait Christian supplied on December 27, 2026, cropped to the face. Keep the line that says it is an AI and not him.
-- First real chat, December 27, 2026: AI Chris worked but was too long and formal. His own answer to "why should I care" is now in `rules.ts` under HIS ANSWERS. Add more there only in his words.
+- The chat is named **AI Chris**. Its picture, `public/chat/ai-chris.jpg`, is the star-eye portrait Christian supplied on December 27, 2026, cropped to the face. It speaks as Christian in first person because he asked for that. Keep two things: the label above the chat that says it is the AI version of him, and the rule that it tells the truth when someone sincerely asks.
+- First real chat, December 27, 2026: AI Chris worked but was too long and formal. His own answer to "why should I care" is now in `rules.ts` under MY ANSWERS. Add more there only in his words.
 - The chat answers inside the Claude page through the visitor's own Claude account. Elsewhere it uses the Supabase function. Both read the same rules file.
 - Going around the board was tested through all four spins on phone and desktop. The chat was tested with a stand-in reply, then by Christian with real ones.
 

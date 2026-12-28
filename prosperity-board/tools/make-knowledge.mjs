@@ -8,7 +8,7 @@ const grab = (k) => [...src.matchAll(new RegExp(`^    ${k}: "(.*)",$`, "gm"))].m
 const [ids, titles, stories, decided, limits] = ["id", "title", "story", "decided", "limits"].map(grab);
 const me = [...readFileSync(new URL("../src/Practice.tsx", import.meta.url), "utf8").matchAll(/^        <p>(.*)<\/p>$/gm)].map((m) => m[1]);
 for (const e of read("education")) me.push(`${e.title}: ${e.text.join(" ")}`);
-const text = `HOW CHRISTIAN CREATES (his own words, first person; quote or attribute to him, never speak as him)
+const text = `HOW I CREATE (my own words; this is what you may say about my life)
 ${me.join("\n")}
 
 THE BOARD

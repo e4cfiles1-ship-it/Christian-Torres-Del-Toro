@@ -124,12 +124,12 @@ export default function Guide({ guide, onAction }: { guide: GuideLink; onAction:
         <div className="guide-log">
           <div className="guide-top">
             <img src={FACE} alt="" width={56} height={56} />
-            <p><b>AI Chris</b> An AI Christian made to sound like him. It isn’t him. {mode === "involve" ? "Skip anything you want. Your involvement form is submitted only when you approve it. Avoid sharing sensitive personal details in chat." : ""}</p>
+            <p><b>AI Chris</b> The AI version of me, built from my words. {mode === "involve" ? "Skip anything you want. Your involvement form is submitted only when you approve it. Avoid sharing sensitive personal details in chat." : ""}</p>
             <button className="plain" onClick={() => setOpen(false)}>Close</button>
           </div>
           <div aria-live="polite">
             {msgs.map((m, i) => m.role === "user" ? <p key={i} className="msg user">{m.text}</p> : <div key={i} className="from-chris"><img src={FACE} alt="AI Chris" width={36} height={36} /><p className="msg assistant">{m.text}</p></div>)}
-            {busy && <p className="msg assistant wait">AI Chris is thinking…</p>}
+            {busy && <p className="msg assistant wait">Thinking…</p>}
           </div>
           {review && (
             <form className="review" onSubmit={(e) => { e.preventDefault(); save(); }}>
