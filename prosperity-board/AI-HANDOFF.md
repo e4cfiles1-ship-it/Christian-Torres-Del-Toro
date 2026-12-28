@@ -20,8 +20,9 @@ Your next jobs:
 - Passing GO, by rolling or with the Next button, moves the board to the next spin. Going back past GO moves it down one.
 - Chance in Spins Two and Three pulls the four reels once per landing. No rerolls. Entries come from the packet, p. 272.
 - The chat is named **AI Chris**. Its picture, `public/chat/ai-chris.jpg`, is the star-eye portrait Christian supplied on December 27, 2026, cropped to the face. Keep the line that says it is an AI and not him.
+- First real chat, December 27, 2026: AI Chris worked but was too long and formal. His own answer to "why should I care" is now in `rules.ts` under HIS ANSWERS. Add more there only in his words.
 - The chat answers inside the Claude page through the visitor's own Claude account. Elsewhere it uses the Supabase function. Both read the same rules file.
-- Going around the board was tested through all four spins on phone and desktop. The chat was tested with a stand-in reply only.
+- Going around the board was tested through all four spins on phone and desktop. The chat was tested with a stand-in reply, then by Christian with real ones.
 
 ## Decisions waiting on Christian
 - The packet (p. 271) proposes a different Community Chest order from the one he locked in conversation. The board uses the one he locked: uniform, cleanup and sign, musicians; bus tour, car show, tie-dye; then dogs, senior center, and The Return, which is still a proposal.
